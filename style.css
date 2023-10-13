@@ -1,0 +1,28 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+/* Reset */
+body {
+  margin: 0;
+  padding: 4.5rem 0 0 0;
+  font-family: "Inter", sans-serif;
+}
+
+a {
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--bs-primary) !important;
+}
+
+.navbar {
+  height: 4.5rem;
+  width: 100%;
+  position: fixed;
+  top: 0;
+}
+
+.navbar input,
+.navbar input:focus {
+  border-color: var(--bs-primary) !important;
+  box-shadow: none !important;
+}
