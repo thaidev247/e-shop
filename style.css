@@ -20,3 +20,46 @@ a {
   position: fixed;
   top: 0;
 }
+
+.product-card {
+  width: max-content;
+  padding: 28px;
+  border-radius: 15px;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+
+}
+
+.product-info p {
+  padding: 0;
+  margin: 0;
+}
+
+.product-info input {
+  width: 50px;
+}
+
+.product-info i {
+  font-size: 28px;
+}
+
+.product-name {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.product-price {
+  color: red;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.product-discount {
+  font-size: 11px;
+  color: coral;
+  text-decoration: line-through;
+}
