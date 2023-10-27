@@ -1,11 +1,40 @@
 [
-    {
-        "name": "iPhone 15 Pro Max",
-        "price": "34.490.000đ",
-        "colors": [
-            "Titan Trắng",
-            "Titan Đen"
-        ],
-        "image": "/assets/images/iphone-15-pro-max.png"
-    }
+  {
+    "name": "iPhone 11",
+    "price": ["11.990.000", "13.990.000"],
+    "colors": ["Đen", "Trắng", "Tím", "Xanh lá"],
+    "screen": {
+      "size": 6.1,
+      "technology": "IPS LCD",
+      "resolution": "Liquid Retina"
+    },
+    "cameras": {
+      "back": "2 camera 12 MP",
+      "front": "12MP"
+    },
+    "chip": "Apple A13 Bionic",
+    "rams": [4],
+    "storages": [64, 128],
+    "battery": 3110,
+    "image": "/assets/images/iphone-11.png"
+  },
+  {
+    "name": "iPhone 12",
+    "price": ["17.990.000", "16.490.000"],
+    "colors": ["Đen", "Trắng", "Tím", "Xanh lá", "Xanh dương", "Đỏ"],
+    "screen": {
+      "size": 6.1,
+      "technology": "OLED",
+      "resolution": "Super Retina XDR"
+    },
+    "cameras": {
+      "back": "2 camera 12 MP",
+      "front": "12MP"
+    },
+    "chip": "Apple A14 Bionic",
+    "rams": [4],
+    "storages": [64, 128],
+    "battery": 3110,
+    "image": "/assets/images/iphone-12.png"
+  }
 ]
