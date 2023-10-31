@@ -19,7 +19,7 @@
 - Tên người dùng / email
 - Mật khẩu
 - Quên mật khẩu
-- Đã có tài khoản?
+- Chưa có tài khoản?
 
 :red_circle: 3. Đăng ký (Thiện)  
 
@@ -27,6 +27,7 @@
 - Email
 - Mật khẩu
 - Xác nhận mật khẩu
+- Đã có tài khoản
 
 :red_circle: 4. Giỏ hàng (Chung)  
 
@@ -45,6 +46,7 @@
 - Tên người dùng
 - Email
 - Địa chỉ giao hàng
+- Lịch sử mua hàng (Tuỳ chọn)
 
 :red_circle: 7. Tìm kiếm (Chung)
 
