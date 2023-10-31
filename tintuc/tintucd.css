@@ -1,0 +1,23 @@
+
+body {
+   display: block;
+   margin: 50px 300px;
+}
+.tin p {
+   font-size: medium;
+   line-height: 30px;
+}
+a  {
+   background-color:black;
+   text-decoration: none;
+}
+a {
+   display: block;
+   position: fixed;
+   top: 100px;
+   right: 200px;
+}
+
+ 
+
+       
