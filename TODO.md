@@ -11,7 +11,7 @@
 
 :red_circle: 1. Trang chủ (Thái)
 
-- Tất cả sản phầm  
+- Tất cả sản phẩm  
 - Bộ lọc (tuỳ chọn)
 
 :red_circle: 2. Đăng nhập (Vinh)  
