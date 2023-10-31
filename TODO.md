@@ -50,4 +50,9 @@
 
 :red_circle: 7. Tìm kiếm (Chung)
 
+# Các thành phần
+
+:red_circle: - Navbar  
+:red_circle: - Footer
+
 # Kết nối, hoàn thiện
