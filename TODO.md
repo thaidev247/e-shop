@@ -52,7 +52,7 @@
 
 # Các thành phần
 
-:red_circle: - Navbar  
-:red_circle: - Footer
+:red_circle: Navbar  
+:red_circle: Footer
 
 # Kết nối, hoàn thiện
