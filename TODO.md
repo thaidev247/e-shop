@@ -11,14 +11,41 @@
 
 :red_circle: 1. Trang chủ (Thái)
 
-    Tất cả sản phầm  
-    Bộ lọc (tuỳ chọn)
+- Tất cả sản phầm  
+- Bộ lọc (tuỳ chọn)
 
 :red_circle: 2. Đăng nhập (Vinh)  
+
+- Tên người dùng / email
+- Mật khẩu
+- Quên mật khẩu
+- Đã có tài khoản?
+
 :red_circle: 3. Đăng ký (Thiện)  
+
+- Tên người dùng
+- Email
+- Mật khẩu
+- Xác nhận mật khẩu
+
 :red_circle: 4. Giỏ hàng (Chung)  
+
+- Danh sách sản phẩm  
+    - STT
+    - Ảnh
+    - Tên
+    - Số lượng
+    - Đơn giá
+    - Thành tiền
+- Tổng thanh toán
+
 :red_circle: 5. Tin tức (Kiệt)  
 :red_circle: 6. Thông tin tài khoản (Thái)  
+
+- Tên người dùng
+- Email
+- Địa chỉ giao hàng
+
 :red_circle: 7. Tìm kiếm (Chung)
 
 # Kết nối, hoàn thiện
