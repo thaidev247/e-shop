@@ -20,7 +20,7 @@ function generateHeaderAndFooter() {
   const footerCopy = document.createElement("span");
 
   // Navbar
-  navBar.className = "nav";
+  navBrand.href = "/";
   navBrand.className = "brand";
   navBrand.textContent = "E-Shop";
   navEnd.className = "nav-end";
@@ -30,13 +30,14 @@ function generateHeaderAndFooter() {
   searchInput.placeholder = "Nhập tên sản phẩm...";
   cartIcon.className = "fas fa-cart-shopping";
   navAccount.className = "nav-account";
-  signUpButton.className = "btn btn-ghost";
+  signUpButton.className = "button button-ghost";
   signUpButton.textContent = "Đăng Ký";
-  signInButton.className = "btn btn-primary";
+  signInButton.className = "button button-primary";
   signInButton.textContent = "Đăng Nhập";
 
   // Footer
   footerStart.className = "footer-start";
+  footerBrand.href = "/";
   footerBrand.className = "brand";
   footerBrand.textContent = "E-Shop";
   footerCopy.innerHTML = "2023 &copy; Team 9 CT188/01";

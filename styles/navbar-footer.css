@@ -1,0 +1,124 @@
+:root {
+  --black: #000000;
+  --white: #ffffff;
+  --primary: #3b82f6;
+  --background: #f5f5f5;
+  --foreground: #0a0a0a;
+  --gray-50: #fafafa;
+  --gray-200: #e5e5e5;
+  --gray-600: #525252;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 5rem;
+  padding: 0 1rem;
+  background-color: var(--gray-50);
+  box-shadow: 0px 2px 10px 0px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+}
+
+footer {
+  height: 10rem;
+  background-color: var(--gray-50);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  box-shadow: 0px -2px 10px 0px rgba(0, 0, 0, 0.25);
+}
+
+input[type="text"],
+input[type="text"]:focus {
+  height: 3rem;
+  border-radius: 10px;
+  padding: 0 1rem;
+  border: none;
+  font-size: 12pt;
+  background-color: var(--gray-200);
+  outline: none;
+}
+
+.brand {
+  text-decoration: none;
+  font-size: xx-large;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+}
+
+.search-box i {
+  font-size: large;
+  margin-right: -2rem;
+  z-index: 1;
+  color: var(--gray-600);
+}
+
+.search-box input,
+.search-box input:focus {
+  width: 16rem;
+  padding-left: 2.5rem;
+}
+
+.nav-end {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-end i.fa-cart-shopping {
+  font-size: x-large;
+  color: var(--white);
+  background-color: var(--primary);
+  border-radius: 10px;
+  padding: 0.5rem;
+}
+
+.nav-account {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.footer-start {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+}
+
+.footer-start span {
+  font-weight: bold;
+}
+
+.button {
+  font-weight: 500;
+  border: none;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  font-size: medium;
+  cursor: pointer;
+  background-color: var(--gray-200);
+}
+
+.button-primary {
+  background-color: var(--primary);
+  color: var(--gray-50);
+}
+
+.button-ghost {
+  background-color: transparent;
+  color: var(--primary);
+}
+
+.button-ghost:hover {
+  background-color: var(--gray-200);
+}
