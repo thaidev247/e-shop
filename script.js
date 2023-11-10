@@ -33,7 +33,7 @@ function generateProducts(products = [], destination = "") {
     productRating.className = "flex w-full";
     ramAndStorage.className = "flex justify-between";
     buyNowContainer.className = "flex justify-between items-center";
-    buyNowButton.className = "btn btn-primary";
+    buyNowButton.className = "button button-primary";
     buyNowButton.textContent = "Mua Ngay";
     addToCartContainer.className = "flex items-center";
     quanityInput.id = product.id;
@@ -48,7 +48,7 @@ function generateProducts(products = [], destination = "") {
     if (product.rams.length > 1) productRam.className = "button-group";
     product.rams.forEach((ram) => {
       const ramButton = document.createElement("button");
-      ramButton.className = "btn btn-xs";
+      ramButton.className = "button button-xs";
       ramButton.textContent = ram + "GB";
       productRam.appendChild(ramButton);
     });
@@ -56,7 +56,7 @@ function generateProducts(products = [], destination = "") {
     if (product.storages.length > 1) productStorage.className = "button-group";
     product.storages.forEach((storage) => {
       const storageButton = document.createElement("button");
-      storageButton.className = "btn btn-xs";
+      storageButton.className = "button button-xs";
       storageButton.textContent = storage == 1024 ? "1TB" : storage + "GB";
       productStorage.appendChild(storageButton);
     });

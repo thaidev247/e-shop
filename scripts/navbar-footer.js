@@ -13,6 +13,12 @@ function generateHeaderAndFooter() {
   const navAccount = document.createElement("div");
   const signUpButton = document.createElement("button");
   const signInButton = document.createElement("button");
+  const signUpLink = document.createElement("a");
+  const signInLink = document.createElement("a");
+  const drawerIcon = document.createElement("i");
+
+  // Sidebar
+  const sideBarContainer = document.createElement("div");
 
   // Footer
   const footerStart = document.createElement("div");
@@ -34,6 +40,14 @@ function generateHeaderAndFooter() {
   signUpButton.textContent = "Đăng Ký";
   signInButton.className = "button button-primary";
   signInButton.textContent = "Đăng Nhập";
+  signUpLink.href = "/dang-ky";
+  signInLink.href = "/dang-nhap";
+  drawerIcon.className = "fas fa-bars drawer-icon";
+  drawerIcon.setAttribute("data-bs-toggle", "drawer");
+  drawerIcon.setAttribute("data-bs-target", "#sidebar");
+
+  // Sidebar
+  sideBarContainer.className = "offcanvas offcanvas-end";
 
   // Footer
   footerStart.className = "footer-start";
@@ -43,8 +57,10 @@ function generateHeaderAndFooter() {
   footerCopy.innerHTML = "2023 &copy; Team 9 CT188/01";
 
   // Navbar
-  navAccount.appendChild(signUpButton);
-  navAccount.appendChild(signInButton);
+  signUpLink.appendChild(signUpButton);
+  signInLink.appendChild(signInButton);
+  navAccount.appendChild(signUpLink);
+  navAccount.appendChild(signInLink);
   searchBox.appendChild(searchIcon);
   searchBox.appendChild(searchInput);
   navEnd.appendChild(searchBox);
