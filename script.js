@@ -31,8 +31,8 @@ function generateProducts(products = [], destination = "") {
     productPrice.textContent = product.price[0].toLocaleString("vi-VN") + "đ";
     productColors.className = "flex w-full";
     productRating.className = "flex w-full";
-    ramAndStorage.className = "flex justify-between";
-    buyNowContainer.className = "flex justify-between items-center";
+    ramAndStorage.className = "ram-storage";
+    buyNowContainer.className = "buy-now-container";
     buyNowButton.className = "button button-primary";
     buyNowButton.textContent = "Mua Ngay";
     addToCartContainer.className = "flex items-center";
@@ -70,7 +70,7 @@ function generateProducts(products = [], destination = "") {
     const starCount = parseInt(Math.random() * 4 + 1);
     for (let i = 0; i < starCount; i++) {
       const star = document.createElement("i");
-      star.className = "fas fa-star";
+      star.className = "fa-solid fa-star";
       star.style.color = "var(--orange)";
       star.style.fontSize = "1.2rem";
       productRating.appendChild(star);
@@ -78,7 +78,7 @@ function generateProducts(products = [], destination = "") {
 
     for (let i = 0; i < 5 - starCount; i++) {
       const star = document.createElement("i");
-      star.className = "fas fa-star";
+      star.className = "fa-solid fa-star";
       star.style.color = "var(--gray-400)";
       star.style.fontSize = "1.2rem";
       productRating.appendChild(star);

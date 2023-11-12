@@ -19,6 +19,8 @@ function generateHeaderAndFooter() {
 
   // Sidebar
   const sideBarContainer = document.createElement("div");
+  const sideBarHeader = document.createElement("div");
+  const closeIcon = document.createElement("i");
 
   // Footer
   const footerStart = document.createElement("div");
@@ -43,11 +45,15 @@ function generateHeaderAndFooter() {
   signUpLink.href = "/dang-ky";
   signInLink.href = "/dang-nhap";
   drawerIcon.className = "fas fa-bars drawer-icon";
-  drawerIcon.setAttribute("data-bs-toggle", "drawer");
+  drawerIcon.setAttribute("data-bs-toggle", "offcanvas");
   drawerIcon.setAttribute("data-bs-target", "#sidebar");
 
   // Sidebar
   sideBarContainer.className = "offcanvas offcanvas-end";
+  sideBarContainer.id = "sidebar";
+  sideBarHeader.className = "sidebar-header";
+  closeIcon.className = "fas fa-times";
+  closeIcon.setAttribute("data-bs-dismiss", "offcanvas");
 
   // Footer
   footerStart.className = "footer-start";
@@ -56,7 +62,6 @@ function generateHeaderAndFooter() {
   footerBrand.textContent = "E-Shop";
   footerCopy.innerHTML = "2023 &copy; Team 9 CT188/01";
 
-  // Navbar
   signUpLink.appendChild(signUpButton);
   signInLink.appendChild(signInButton);
   navAccount.appendChild(signUpLink);
@@ -66,8 +71,13 @@ function generateHeaderAndFooter() {
   navEnd.appendChild(searchBox);
   navEnd.appendChild(cartIcon);
   navEnd.appendChild(navAccount);
+  navEnd.appendChild(drawerIcon);
   navBar.appendChild(navBrand);
   navBar.appendChild(navEnd);
+  sideBarHeader.appendChild(closeIcon);
+  sideBarContainer.appendChild(sideBarHeader);
+  sideBarContainer.appendChild(searchBox.cloneNode(true));
+  navBar.appendChild(sideBarContainer);
 
   // Footer
   footerStart.appendChild(footerBrand);
@@ -77,4 +87,14 @@ function generateHeaderAndFooter() {
   footer.appendChild(footerStart);
 }
 
+function handleSearchSubmit(event) {
+  if (event.key == "Enter") {
+    window.location.href = "/tim-kiem/?q=" + event.target.value;
+  }
+}
+
 generateHeaderAndFooter();
+
+document.querySelectorAll(".search-box input").forEach((inputEl) => {
+  inputEl.addEventListener("keyup", (event) => handleSearchSubmit(event));
+});

@@ -60,7 +60,7 @@
 
 :white_check_mark: 1. Trang chủ (Thái)
 
-- :white_check_mark: Tất cả sản phẩm
+- Tất cả sản phẩm
 - Bộ lọc (tuỳ chọn)
 
 :red_circle: 2. Đăng nhập (Vinh)
@@ -97,7 +97,7 @@
 - Địa chỉ giao hàng
 - Lịch sử mua hàng (Tuỳ chọn)
 
-:red_circle: 7. Tìm kiếm (Chung)
+:white_check_mark: 7. Tìm kiếm (Chung)
 
 # Các thành phần chung
 
