@@ -14,7 +14,22 @@
     <!-- Header -->
     <header></header>
     <!-- Main Content -->
-    <div id="filter"></div>
+    <div class="filter">
+      <div class="sort">
+        <label for="sort">Sắp xếp theo</label>
+        <select
+          class="form-select"
+          name="sort"
+          id="sort"
+          onchange="getProducts().then(products => reGenerateProducts(event.target.value, products))"
+        >
+          <option value="1">Tên (A - Z)</option>
+          <option value="2">Tên (Z - A)</option>
+          <option value="3">Giá (thấp đến cao)</option>
+          <option value="4">Giá (cao đến thấp)</option>
+        </select>
+      </div>
+    </div>
     <main class="grid-view"></main>
     <!-- Footer -->
     <footer></footer>
@@ -22,7 +37,15 @@
     <script src="/js/navbar-footer.js"></script>
     <script src="script.js"></script>
     <script>
-      getProducts().then((products) => generateProducts(products, "main"));
+      window.onload = () => {
+        const sortOption = window.localStorage.getItem("sort");
+        document.querySelector(".sort select").value = sortOption || "1";
+        getProducts().then((products) => {
+          reGenerateProducts(sortOption || "1", products);
+        });
+        updateCart();
+      };
+      window.onstorage = () => updateCart();
     </script>
   </body>
 </html>

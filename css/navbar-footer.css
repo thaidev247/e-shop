@@ -78,6 +78,7 @@ footer {
   color: var(--primary);
   border-radius: 10px;
   padding: 0.4rem;
+  cursor: pointer;
 }
 
 .nav-account {

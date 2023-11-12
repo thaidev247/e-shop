@@ -1,0 +1,110 @@
+window.onstorage = () => {
+  items = Object.keys(window.localStorage)
+    .filter((key) => key.includes("cart"))
+    .map((key) => {
+      return { id: key.replace("cart-", ""), quanity: window.localStorage.getItem(key) };
+    });
+  showCart();
+  updateCart();
+};
+
+showCart();
+
+let items = Object.keys(window.localStorage)
+  .filter((key) => key.includes("cart"))
+  .map((key) => {
+    return { id: key.replace("cart-", ""), quanity: window.localStorage.getItem(key) };
+  });
+
+function showCart() {
+  document.querySelector("tbody").innerHTML = "";
+  document.querySelector("table").classList.add("d-table");
+  document.querySelector("table").classList.remove("d-none");
+  document.getElementById("clear-all").classList.add("d-flex");
+  document.getElementById("clear-all").classList.remove("d-none");
+  document.querySelector("main div").classList.remove("d-flex");
+  document.querySelector("main div").classList.add("d-none");
+  document.querySelector("#confirm-button").classList.add("d-block");
+  getProducts().then((products) => {
+    let totalPurchases = 0;
+    items.forEach((item, i) => {
+      const product = products.find((p) => p.id == item.id);
+      if (product) {
+        product.quanity = item.quanity;
+        createRow(i, product);
+        totalPurchases += product.quanity * product.price;
+      }
+    });
+    document.querySelector("#total-purchase").textContent = totalPurchases.toLocaleString("vi-VN") + "đ";
+  });
+}
+
+function createRow(index, product) {
+  const row = document.createElement("tr");
+  const indexCell = document.createElement("td");
+  const imageCell = document.createElement("td");
+  const image = document.createElement("img");
+  const nameCell = document.createElement("td");
+  const quanityCell = document.createElement("td");
+  const priceCell = document.createElement("td");
+  const totalCostCell = document.createElement("td");
+  const removeCell = document.createElement("td");
+  const removeIcon = document.createElement("i");
+
+  indexCell.textContent = index + 1;
+  image.src = product.image;
+  image.alt = product.name;
+  image.style.width = "10rem";
+  nameCell.textContent = product.name;
+  quanityCell.textContent = product.quanity;
+  priceCell.textContent = product.price.toLocaleString("vi-VN") + "đ";
+  totalCostCell.textContent = (product.price * product.quanity).toLocaleString("vi-VN") + "đ";
+  removeIcon.className = "fas fa-trash-alt text-danger";
+  removeIcon.style.cursor = "pointer";
+
+  row.appendChild(indexCell);
+  row.appendChild(imageCell);
+  imageCell.appendChild(image);
+  removeCell.appendChild(removeIcon);
+  row.appendChild(nameCell);
+  row.appendChild(quanityCell);
+  row.appendChild(priceCell);
+  row.appendChild(totalCostCell);
+  row.appendChild(removeCell);
+
+  document.querySelector("table tbody").appendChild(row);
+
+  removeCell.onclick = () => {
+    window.localStorage.removeItem(`cart-${product.id}`);
+    row.remove();
+    updateCart();
+    const totalPurchases = document.getElementById("total-purchase");
+    const totalValue = parseInt(totalPurchases.innerText.replaceAll(".", "").replace("đ", ""));
+    totalPurchases.textContent = (totalValue - product.price * product.quanity).toLocaleString("vi-VN") + "đ";
+  };
+}
+
+function clearCart() {
+  document.querySelector("table tbody").innerHTML = "";
+  document.getElementById("total-purchase").textContent = "0đ";
+  Object.keys(window.localStorage)
+    .filter((key) => key.startsWith("cart"))
+    .forEach((key) => window.localStorage.removeItem(key));
+  updateCart();
+  items = [];
+}
+
+function confirmPurchase(button) {
+  if (items.length > 0) {
+    clearCart();
+    document.querySelector("table").classList.add("d-none");
+    document.getElementById("clear-all").classList.add("d-none");
+    document.querySelector("main div").classList.remove("d-none");
+    document.querySelector("main div").classList.add("d-flex");
+    button.classList.remove("d-block");
+    button.classList.add("d-none");
+  }
+}
+async function getProducts() {
+  return fetch("/assets/database/database.json").then((res) => res.json());
+}

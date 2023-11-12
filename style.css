@@ -101,6 +101,35 @@ input[type="text"]:focus {
   border-bottom-left-radius: 0px;
 }
 
+.alert-placeholder {
+  padding: 1rem;
+}
+
+.filter {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 1rem 2rem;
+}
+
+.sort {
+  display: flex;
+  cursor: pointer;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sort select, select:focus {
+  display: inline-block;
+  box-shadow: unset !important;
+  border-color: var(--gray-200) !important;
+}
+
+.sort label {
+  white-space: nowrap;
+}
+
 .product-container {
   display: flex;
   flex-direction: column;
@@ -217,7 +246,7 @@ i.add-to-cart {
 @media (min-width: 1920px) {
   main.grid-view {
     grid-template-columns: repeat(7, minmax(0, 1fr));
-    padding: 2rem;
+    padding: 1rem 2rem;
     gap: 1.5rem;
   }
 

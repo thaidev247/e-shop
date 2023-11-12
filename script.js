@@ -3,6 +3,7 @@ async function getProducts() {
 }
 
 function generateProducts(products = [], destination = "") {
+  document.querySelector(destination).innerHTML = "";
   products.forEach((product) => {
     const productContainer = document.createElement("div");
     const productImage = document.createElement("img");
@@ -21,14 +22,13 @@ function generateProducts(products = [], destination = "") {
     const addToCartIcon = document.createElement("i");
 
     productContainer.className = "product-container";
-    productContainer.id = product.id;
     productImage.className = "product-image";
     productImage.src = product.image;
     productInfo.className = "product-info";
     productName.className = "product-name";
     productName.textContent = product.name;
     productPrice.className = "product-price";
-    productPrice.textContent = product.price[0].toLocaleString("vi-VN") + "đ";
+    productPrice.textContent = product.price.toLocaleString("vi-VN") + "đ";
     productColors.className = "flex w-full";
     productRating.className = "flex w-full";
     ramAndStorage.className = "ram-storage";
@@ -36,7 +36,7 @@ function generateProducts(products = [], destination = "") {
     buyNowButton.className = "button button-primary";
     buyNowButton.textContent = "Mua Ngay";
     addToCartContainer.className = "flex items-center";
-    quanityInput.id = product.id;
+    quanityInput.id = product.id + "-quanity";
     quanityInput.className = "quanity-input";
     quanityInput.type = "number";
     quanityInput.min = 1;
@@ -44,6 +44,11 @@ function generateProducts(products = [], destination = "") {
     quanityInput.value = 1;
     addToCartIcon.className = "fas fa-cart-plus add-to-cart";
     addToCartIcon.id = product.id;
+
+    addToCartIcon.onclick = (event) => {
+      event.preventDefault();
+      addToCart(event.target.id);
+    };
 
     if (product.rams.length > 1) productRam.className = "button-group";
     product.rams.forEach((ram) => {
@@ -100,5 +105,65 @@ function generateProducts(products = [], destination = "") {
     productContainer.appendChild(productInfo);
 
     document.querySelector(destination).appendChild(productContainer);
+  });
+}
+
+function reGenerateProducts(sortOptions, products) {
+  window.localStorage.setItem("sort", sortOptions);
+  switch (sortOptions) {
+    case "1":
+      return generateProducts(sortProducts(products, "name", "asc"), "main");
+    case "2":
+      return generateProducts(sortProducts(products, "name", "desc"), "main");
+    case "3":
+      return generateProducts(sortProducts(products, "price", "asc"), "main");
+    case "4":
+      return generateProducts(sortProducts(products, "price", "desc"), "main");
+  }
+}
+
+function addToCart(productId) {
+  const quanity = parseInt(document.getElementById(productId + "-quanity").value);
+  let current = 0;
+  if (window.localStorage.getItem(`cart-${productId}`)) {
+    current = parseInt(window.localStorage.getItem(`cart-${productId}`));
+  }
+  const totalQuanity = current + quanity <= 100 ? current + quanity : 100;
+  window.localStorage.setItem(`cart-${productId}`, totalQuanity);
+  updateCart();
+}
+
+function updateCart() {
+  const itemCount = Object.keys(window.localStorage).filter((key) => key.startsWith("cart")).length;
+  document.querySelector(".cart-badge").textContent = itemCount > 0 ? itemCount : "";
+}
+
+function appendAlert(message, type, destination) {
+  document.querySelector(destination).innerHTML = "";
+  const wrapper = document.createElement("div");
+  wrapper.innerHTML = [
+    `<div id="add-cart-alert" class="alert alert-${type} alert-dismissible position-fixed role="alert">`,
+    `   <div>${message}</div>`,
+    '   <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>',
+    "</div>",
+  ].join("");
+
+  setTimeout(() => {
+    const al = new bootstrap.Alert("#add-cart-alert");
+    if (al) al.close();
+  }, 3000);
+  document.querySelector(destination).append(wrapper);
+}
+
+function sortProducts(products, sortBy, sortOrder) {
+  return products.sort(function (a, b) {
+    var fieldA = a[sortBy];
+    var fieldB = b[sortBy];
+
+    if (sortBy === "name") {
+      return sortOrder === "asc" ? fieldA.localeCompare(fieldB) : fieldB.localeCompare(fieldA);
+    } else if (sortBy === "price") {
+      return sortOrder === "asc" ? fieldA - fieldB : fieldB - fieldA;
+    }
   });
 }

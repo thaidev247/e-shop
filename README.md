@@ -78,7 +78,7 @@
 - Xác nhận mật khẩu
 - Đã có tài khoản
 
-:red_circle: 4. Giỏ hàng (Chung)
+:white_check_mark: 4. Giỏ hàng (Chung)
 
 - Danh sách sản phẩm
   - STT

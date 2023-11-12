@@ -1,20 +1,52 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Giỏ hàng</title>
     <link rel="stylesheet" href="/css/bootstrap.min.css" />
     <link rel="stylesheet" href="/css/fontawesome.all.min.css" />
     <link rel="stylesheet" href="/css/global.css" />
-    <link rel="stylesheet" href="/css/navbar-footer.css">
-</head>
-<body>
+    <link rel="stylesheet" href="/css/navbar-footer.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <header></header>
-    <main></main>
+    <div id="clear-all">
+      <button class="btn btn-danger" onclick="clearCart()">Xoá tất cả</button>
+    </div>
+    <main class="cart-content">
+      <div class="d-none flex-column align-items-center justify-content-center pt-5">
+        <p>Cảm ơn bạn đã mua sắm tại website!</p>
+        <a href="/"><button class="btn btn-primary">Quay về trang chủ</button></a>
+      </div>
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th scope="col">STT</th>
+            <th scope="col">Ảnh sản phẩm</th>
+            <th scope="col">Tên sản phẩm</th>
+            <th scope="col">Số lượng</th>
+            <th scope="col">Đơn giá</th>
+            <th scope="col">Thành tiền</th>
+            <td></td>
+          </tr>
+        </thead>
+        <tbody></tbody>
+        <tfoot>
+          <tr>
+            <td colspan="5" style="font-weight: bold">Tổng thanh toán (đã bao gồm VAT)</td>
+            <td colspan="2" id="total-purchase">0đ</td>
+          </tr>
+        </tfoot>
+      </table>
+      <button id="confirm-button" class="btn btn-primary d-block" onclick="confirmPurchase(this)">
+        Xác nhận đơn hàng
+      </button>
+    </main>
     <footer></footer>
     <script src="/js/bootstrap.min.js"></script>
     <script src="/js/navbar-footer.js"></script>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>

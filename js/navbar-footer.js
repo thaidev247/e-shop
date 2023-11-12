@@ -9,7 +9,9 @@ function generateHeaderAndFooter() {
   const searchBox = document.createElement("div");
   const searchIcon = document.createElement("i");
   const searchInput = document.createElement("input");
+  const cartLink = document.createElement("a");
   const cartIcon = document.createElement("i");
+  const cartBadge = document.createElement("span");
   const navAccount = document.createElement("div");
   const signUpButton = document.createElement("button");
   const signInButton = document.createElement("button");
@@ -36,7 +38,12 @@ function generateHeaderAndFooter() {
   searchIcon.className = "fas fa-search";
   searchInput.type = "text";
   searchInput.placeholder = "Nhập tên sản phẩm...";
+  cartLink.href = "/gio-hang";
+  cartLink.className = "position-relative";
   cartIcon.className = "fas fa-cart-shopping";
+  cartBadge.className =
+    "cart-badge position-absolute top-0 start-100 translate-middle badge bg-danger border border-light rounded-circle";
+  cartBadge.innerText = "1";
   navAccount.className = "nav-account";
   signUpButton.className = "button button-ghost";
   signUpButton.textContent = "Đăng Ký";
@@ -68,8 +75,10 @@ function generateHeaderAndFooter() {
   navAccount.appendChild(signInLink);
   searchBox.appendChild(searchIcon);
   searchBox.appendChild(searchInput);
+  cartLink.appendChild(cartIcon);
+  cartLink.appendChild(cartBadge);
   navEnd.appendChild(searchBox);
-  navEnd.appendChild(cartIcon);
+  navEnd.appendChild(cartLink);
   navEnd.appendChild(navAccount);
   navEnd.appendChild(drawerIcon);
   navBar.appendChild(navBrand);
@@ -93,7 +102,14 @@ function handleSearchSubmit(event) {
   }
 }
 
+function updateCart() {
+  const itemCount = Object.keys(window.localStorage).filter((key) => key.startsWith("cart")).length;
+  document.querySelector(".cart-badge").textContent = itemCount > 0 ? itemCount : "";
+}
+
 generateHeaderAndFooter();
+
+updateCart();
 
 document.querySelectorAll(".search-box input").forEach((inputEl) => {
   inputEl.addEventListener("keyup", (event) => handleSearchSubmit(event));

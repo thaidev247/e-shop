@@ -2,7 +2,7 @@
   {
     "id": "apple-iphone-11",
     "name": "Apple iPhone 11",
-    "price": [11990000, 13990000],
+    "price": 11990000,
     "colors": ["black", "white", "purple", "green"],
     "rams": [4],
     "storages": [64, 128],
@@ -11,7 +11,7 @@
   {
     "id": "apple-iphone-12",
     "name": "Apple iPhone 12",
-    "price": [17990000, 18990000],
+    "price": 17990000,
     "colors": ["black", "white", "purple", "green", "blue", "red"],
     "rams": [4],
     "storages": [64, 128],
@@ -20,7 +20,7 @@
   {
     "id": "apple-iphone-13",
     "name": "Apple iPhone 13",
-    "price": [18990000, 20990000],
+    "price": 18990000,
     "colors": ["black", "white", "green", "blue", "pink"],
     "rams": [4],
     "storages": [128, 256],
@@ -29,7 +29,7 @@
   {
     "id": "apple-iphone-14",
     "name": "Apple iPhone 14",
-    "price": [21990000, 24990000],
+    "price": 21990000,
     "colors": ["black", "white", "light-purple", "yellow", "blue"],
     "rams": [6],
     "storages": [128, 256],
@@ -38,7 +38,7 @@
   {
     "id": "apple-iphone-14-plus",
     "name": "Apple iPhone 14 Plus",
-    "price": [24990000, 27990000],
+    "price": 24990000,
     "colors": ["black", "white", "light-purple", "yellow", "blue"],
     "rams": [6],
     "storages": [128, 256],
@@ -47,7 +47,7 @@
   {
     "id": "apple-iphone-14-pro",
     "name": "Apple iPhone 14 Pro",
-    "price": [27990000, 29990000, 35990000],
+    "price": 27990000,
     "colors": ["black", "purple", "yellow", "silver"],
     "rams": [6],
     "storages": [128, 256, 512],
@@ -56,7 +56,7 @@
   {
     "id": "apple-iphone-14-pro-max",
     "name": "Apple iPhone 14 Pro Max",
-    "price": [29990000, 32990000, 37990000, 43990000],
+    "price": 29990000,
     "colors": ["black", "purple", "yellow", "silver"],
     "rams": [6],
     "storages": [128, 256, 512, 1024],
@@ -65,7 +65,7 @@
   {
     "id": "apple-iphone-15",
     "name": "Apple iPhone 15",
-    "price": [22990000, 25990000],
+    "price": 22990000,
     "colors": ["black", "light-pink", "light-yellow", "light-blue"],
     "rams": [6],
     "storages": [128, 256],
@@ -74,7 +74,7 @@
   {
     "id": "apple-iphone-15-plus",
     "name": "Apple iPhone 15 Plus",
-    "price": [25990000, 28990000, 34990000],
+    "price": 25990000,
     "colors": ["black", "light-pink", "light-yellow", "light-blue"],
     "rams": [6],
     "storages": [128, 256, 512],
@@ -83,7 +83,7 @@
   {
     "id": "apple-iphone-15-pro",
     "name": "Apple iPhone 15 Pro",
-    "price": [28990000, 31990000, 37990000, 43990000],
+    "price": 28990000,
     "colors": ["black", "blue", "neutral", "white"],
     "rams": [8],
     "storages": [128, 256, 512, 1024],
@@ -92,7 +92,7 @@
   {
     "id": "apple-iphone-15-pro-max",
     "name": "Apple iPhone 15 Pro Max",
-    "price": [34990000, 40990000, 46990000],
+    "price": 34990000,
     "colors": ["black", "blue", "neutral", "white"],
     "rams": [8],
     "storages": [256, 512, 1024],
@@ -101,7 +101,7 @@
   {
     "id": "oppo-a17",
     "name": "OPPO A17",
-    "price": [3990000],
+    "price": 3990000,
     "colors": ["black", "blue"],
     "rams": [4],
     "storages": [64],
@@ -110,7 +110,7 @@
   {
     "id": "oppo-a17k",
     "name": "OPPO A17K",
-    "price": [3290000],
+    "price": 3290000,
     "colors": ["yellow", "blue"],
     "rams": [3],
     "storages": [64],
@@ -119,7 +119,7 @@
   {
     "id": "oppo-a18",
     "name": "OPPO A18",
-    "price": [3690000, 3990000],
+    "price": 3690000,
     "colors": ["black", "blue"],
     "rams": [4],
     "storages": [64, 128],
@@ -128,7 +128,7 @@
   {
     "id": "oppo-a38",
     "name": "OPPO A38",
-    "price": [4490000],
+    "price": 4490000,
     "colors": ["black", "yellow"],
     "rams": [4],
     "storages": [128],
@@ -137,7 +137,7 @@
   {
     "id": "oppo-a57",
     "name": "OPPO A57",
-    "price": [4990000],
+    "price": 4990000,
     "colors": ["black", "yellow", "green"],
     "rams": [4],
     "storages": [128],
@@ -146,7 +146,7 @@
   {
     "id": "oppo-a58",
     "name": "OPPO A58",
-    "price": [4990000, 5990000],
+    "price": 4990000,
     "colors": ["black", "light-blue"],
     "rams": [6, 8],
     "storages": [128],
@@ -155,7 +155,7 @@
   {
     "id": "oppo-a77s",
     "name": "OPPO A77s",
-    "price": [6290000],
+    "price": 6290000,
     "colors": ["black", "light-blue"],
     "rams": [8],
     "storages": [128],
@@ -164,7 +164,7 @@
   {
     "id": "oppo-a78",
     "name": "OPPO A78",
-    "price": [6990000],
+    "price": 6990000,
     "colors": ["black", "green"],
     "rams": [8],
     "storages": [256],
@@ -173,7 +173,7 @@
   {
     "id": "oppo-a98",
     "name": "OPPO A98",
-    "price": [8990000],
+    "price": 8990000,
     "colors": ["black", "green"],
     "rams": [8],
     "storages": [256],
@@ -182,7 +182,7 @@
   {
     "id": "oppo-find-n2-flip",
     "name": "OPPO Find N2 Flip",
-    "price": [19990000],
+    "price": 19990000,
     "colors": ["black", "purple"],
     "rams": [8],
     "storages": [256],
@@ -191,7 +191,7 @@
   {
     "id": "oppo-find-x5-pro",
     "name": "OPPO Find X5 Pro",
-    "price": [32990000],
+    "price": 32990000,
     "colors": ["white"],
     "rams": [12],
     "storages": [256],
@@ -200,7 +200,7 @@
   {
     "id": "oppo-reno7",
     "name": "OPPO Reno7",
-    "price": [7990000],
+    "price": 7990000,
     "colors": ["blue"],
     "rams": [8],
     "storages": [256],
@@ -209,7 +209,7 @@
   {
     "id": "oppo-reno7-z",
     "name": "OPPO Reno7 Z",
-    "price": [7490000],
+    "price": 7490000,
     "colors": ["black"],
     "rams": [8],
     "storages": [128],
@@ -218,7 +218,7 @@
   {
     "id": "oppo-reno8-t",
     "name": "OPPO Reno8 T",
-    "price": [8990000],
+    "price": 8990000,
     "colors": ["black", "orange"],
     "rams": [8],
     "storages": [256],
@@ -227,7 +227,7 @@
   {
     "id": "oppo-reno10",
     "name": "OPPO Reno10",
-    "price": [9990000, 10990000],
+    "price": 9990000,
     "colors": ["blue", "gray"],
     "rams": [8],
     "storages": [128, 256],
@@ -236,7 +236,7 @@
   {
     "id": "oppo-reno10-pro",
     "name": "OPPO Reno10 Pro",
-    "price": [13990000],
+    "price": 13990000,
     "colors": ["purple", "gray"],
     "rams": [12],
     "storages": [256],
@@ -245,7 +245,7 @@
   {
     "id": "oppo-reno10-pro-plus",
     "name": "OPPO Reno10 Pro+",
-    "price": [19990000],
+    "price": 19990000,
     "colors": ["purple", "gray"],
     "rams": [12],
     "storages": [256],
@@ -254,7 +254,7 @@
   {
     "id": "realme-10",
     "name": "realme 10",
-    "price": [6390000],
+    "price": 6390000,
     "colors": ["black", "white"],
     "rams": [8],
     "storages": [256],
@@ -263,7 +263,7 @@
   {
     "id": "realme-11",
     "name": "realme 11",
-    "price": [7390000, 7990000],
+    "price": 7390000,
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128, 256],
@@ -272,7 +272,7 @@
   {
     "id": "realme-11-pro",
     "name": "realme 11 Pro",
-    "price": [11990000],
+    "price": 11990000,
     "colors": ["light-green", "white"],
     "rams": [8],
     "storages": [256],
@@ -281,7 +281,7 @@
   {
     "id": "realme-11-pro-plus",
     "name": "realme 11 Pro+",
-    "price": [14990000],
+    "price": 14990000,
     "colors": ["white"],
     "rams": [12],
     "storages": [512],
@@ -290,7 +290,7 @@
   {
     "id": "realme-c30s",
     "name": "realme C30s",
-    "price": [2690000],
+    "price": 2690000,
     "colors": ["black", "blue"],
     "rams": [3],
     "storages": [64],
@@ -299,7 +299,7 @@
   {
     "id": "realme-c51",
     "name": "realme C51",
-    "price": [3690000, 3990000],
+    "price": 3690000,
     "colors": ["black", "light-blue"],
     "rams": [4],
     "storages": [64, 128],
@@ -308,7 +308,7 @@
   {
     "id": "realme-c53",
     "name": "realme C53",
-    "price": [3990000, 4790000],
+    "price": 3990000,
     "colors": ["black", "yellow"],
     "rams": [6],
     "storages": [128, 256],
@@ -317,7 +317,7 @@
   {
     "id": "samsung-galaxy-a04",
     "name": "Samsung Galaxy A04",
-    "price": [2990000, 3490000],
+    "price": 2990000,
     "colors": ["brown", "black", "dark-green"],
     "rams": [4],
     "storages": [32, 64],
@@ -326,7 +326,7 @@
   {
     "id": "samsung-galaxy-a04s",
     "name": "Samsung Galaxy A04s",
-    "price": [3990000],
+    "price": 3990000,
     "colors": ["brown", "black", "dark-green"],
     "rams": [4],
     "storages": [64],
@@ -335,7 +335,7 @@
   {
     "id": "samsung-galaxy-a05",
     "name": "Samsung Galaxy A05",
-    "price": [3090000, 3490000],
+    "price": 3090000,
     "colors": ["black", "white", "light-green"],
     "rams": [4, 6],
     "storages": [128],
@@ -344,7 +344,7 @@
   {
     "id": "samsung-galaxy-a05s",
     "name": "Samsung Galaxy A05s",
-    "price": [3990000, 4490000],
+    "price": 3990000,
     "colors": ["black", "white", "light-green"],
     "rams": [4, 6],
     "storages": [128],
@@ -353,7 +353,7 @@
   {
     "id": "samsung-galaxy-a14",
     "name": "Samsung Galaxy A14",
-    "price": [4490000, 4990000],
+    "price": 4490000,
     "colors": ["black", "silver", "red"],
     "rams": [4, 6],
     "storages": [128],
@@ -362,7 +362,7 @@
   {
     "id": "samsung-galaxy-a24",
     "name": "Samsung Galaxy A24",
-    "price": [6490000, 5490000],
+    "price": 6490000,
     "colors": ["black", "light-green"],
     "rams": [6, 8],
     "storages": [128],
@@ -371,7 +371,7 @@
   {
     "id": "samsung-galaxy-a34",
     "name": "Samsung Galaxy A34",
-    "price": [8490000, 9490000],
+    "price": 8490000,
     "colors": ["black", "light-green", "silver"],
     "rams": [8],
     "storages": [128, 256],
@@ -380,7 +380,7 @@
   {
     "id": "samsung-galaxy-a54",
     "name": "Samsung Galaxy A54",
-    "price": [10490000, 11490000],
+    "price": 10490000,
     "colors": ["black", "light-green", "purple"],
     "rams": [8],
     "storages": [128, 256],
@@ -389,7 +389,7 @@
   {
     "id": "samsung-galaxy-m34",
     "name": "Samsung Galaxy M34",
-    "price": [7990000],
+    "price": 7990000,
     "colors": ["light-green", "dark-blue"],
     "rams": [8],
     "storages": [128],
@@ -398,7 +398,7 @@
   {
     "id": "samsung-galaxy-m54",
     "name": "Samsung Galaxy M54",
-    "price": [11990000],
+    "price": 11990000,
     "colors": ["silver", "dark-blue"],
     "rams": [8],
     "storages": [256],
@@ -407,7 +407,7 @@
   {
     "id": "samsung-galaxy-s21-fe",
     "name": "Samsung Galaxy S21 FE",
-    "price": [12990000, 18990000],
+    "price": 12990000,
     "colors": ["white", "dark-gray", "light-green", "light-purple"],
     "rams": [6],
     "storages": [128, 256],
@@ -416,7 +416,7 @@
   {
     "id": "samsung-galaxy-s22-ultra",
     "name": "Samsung Galaxy S22 Ultra",
-    "price": [30990000],
+    "price": 30990000,
     "colors": ["black", "dark-green", "red"],
     "rams": [8],
     "storages": [128],
@@ -425,7 +425,7 @@
   {
     "id": "samsung-galaxy-s23",
     "name": "Samsung Galaxy S23",
-    "price": [22990000],
+    "price": 22990000,
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8],
     "storages": [128],
@@ -434,7 +434,7 @@
   {
     "id": "samsung-galaxy-s23-fe",
     "name": "Samsung Galaxy S23 FE",
-    "price": [24990000],
+    "price": 24990000,
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8],
     "storages": [128],
@@ -443,7 +443,7 @@
   {
     "id": "samsung-galaxy-s23-plus",
     "name": "Samsung Galaxy S23+",
-    "price": [26990000, 29990000],
+    "price": 26990000,
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8],
     "storages": [256, 512],
@@ -452,7 +452,7 @@
   {
     "id": "samsung-galaxy-s23-ultra",
     "name": "Samsung Galaxy S23 Ultra",
-    "price": [31990000, 0, 0, 0, 36990000, 44990000],
+    "price": 31990000,
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8, 12],
     "storages": [256, 512, 1024],
@@ -461,7 +461,7 @@
   {
     "id": "samsung-galaxy-z-flip4",
     "name": "Samsung Galaxy Z Flip4",
-    "price": [23990000, 29490000],
+    "price": 23990000,
     "colors": ["light-blue", "gray"],
     "rams": [8],
     "storages": [128, 512],
@@ -470,7 +470,7 @@
   {
     "id": "samsung-galaxy-z-flip5",
     "name": "Samsung Galaxy Z Flip5",
-    "price": [23990000, 29490000],
+    "price": 23990000,
     "colors": ["light-purple", "gray", "light-yellow"],
     "rams": [8],
     "storages": [128, 512],
@@ -479,7 +479,7 @@
   {
     "id": "samsung-galaxy-z-fold4",
     "name": "Samsung Galaxy Z Fold4",
-    "price": [40990000, 44490000],
+    "price": 40990000,
     "colors": ["light-green", "cream", "black"],
     "rams": [12],
     "storages": [256, 512],
@@ -488,7 +488,7 @@
   {
     "id": "samsung-galaxy-z-fold5",
     "name": "Samsung Galaxy Z Fold5",
-    "price": [40990000, 44990000, 51990000],
+    "price": 40990000,
     "colors": ["light-blue", "cream", "black"],
     "rams": [12],
     "storages": [256, 512, 1024],
@@ -497,7 +497,7 @@
   {
     "id": "vivo-v25",
     "name": "vivo V25",
-    "price": [10490000],
+    "price": 10490000,
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128],
@@ -506,7 +506,7 @@
   {
     "id": "vivo-v25e",
     "name": "vivo V25e",
-    "price": [8490000],
+    "price": 8490000,
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128],
@@ -515,7 +515,7 @@
   {
     "id": "vivo-v25-pro",
     "name": "vivo V25 Pro",
-    "price": [13990000],
+    "price": 13990000,
     "colors": ["black", "blue"],
     "rams": [8],
     "storages": [128],
@@ -524,7 +524,7 @@
   {
     "id": "vivo-v27e",
     "name": "vivo V27e",
-    "price": [8990000],
+    "price": 8990000,
     "colors": ["black", "light-purple"],
     "rams": [8],
     "storages": [256],
@@ -533,7 +533,7 @@
   {
     "id": "vivo-v29",
     "name": "vivo V29",
-    "price": [9990000],
+    "price": 9990000,
     "colors": ["black", "light-purple"],
     "rams": [12],
     "storages": [256],
@@ -542,7 +542,7 @@
   {
     "id": "vivo-v29e",
     "name": "vivo V29e",
-    "price": [8990000, 9990000],
+    "price": 8990000,
     "colors": ["black", "light-purple"],
     "rams": [8, 12],
     "storages": [256],
@@ -551,7 +551,7 @@
   {
     "id": "vivo-y02s",
     "name": "vivo Y02s",
-    "price": [3290000],
+    "price": 3290000,
     "colors": ["black", "light-blue"],
     "rams": [3],
     "storages": [64],
@@ -560,7 +560,7 @@
   {
     "id": "vivo-y02t",
     "name": "vivo Y02T",
-    "price": [2990000],
+    "price": 2990000,
     "colors": ["black", "light-blue"],
     "rams": [4],
     "storages": [64],
@@ -569,7 +569,7 @@
   {
     "id": "vivo-y16",
     "name": "vivo Y16",
-    "price": [3990000],
+    "price": 3990000,
     "colors": ["black", "yellow"],
     "rams": [4],
     "storages": [64],
@@ -578,7 +578,7 @@
   {
     "id": "vivo-y22s",
     "name": "vivo Y22s",
-    "price": [5290000, 5990000],
+    "price": 5290000,
     "colors": ["light-blue", "dark-blue"],
     "rams": [4, 8],
     "storages": [128],
@@ -587,7 +587,7 @@
   {
     "id": "vivo-y35",
     "name": "vivo Y35",
-    "price": [6990000],
+    "price": 6990000,
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128],
@@ -596,7 +596,7 @@
   {
     "id": "vivo-y36",
     "name": "vivo Y36",
-    "price": [6290000, 6990000],
+    "price": 6290000,
     "colors": ["black", "light-green"],
     "rams": [8],
     "storages": [128, 256],
@@ -605,7 +605,7 @@
   {
     "id": "xiaomi-12",
     "name": "Xiaomi 12",
-    "price": [13990000],
+    "price": 13990000,
     "colors": ["gray", "light-blue", "light-purple"],
     "rams": [8],
     "storages": [256],
@@ -614,7 +614,7 @@
   {
     "id": "xiaomi-13-lite",
     "name": "Xiaomi 13 Lite",
-    "price": [11490000],
+    "price": 11490000,
     "colors": ["black", "light-blue"],
     "rams": [8],
     "storages": [256],
@@ -623,7 +623,7 @@
   {
     "id": "xiaomi-redmi-12",
     "name": "Xiaomi Redmi 12",
-    "price": [4290000, 4790000],
+    "price": 4290000,
     "colors": ["silver", "black", "light-blue"],
     "rams": [4, 8],
     "storages": [128],
@@ -632,7 +632,7 @@
   {
     "id": "xiaomi-redmi-12c",
     "name": "Xiaomi Redmi 12C",
-    "price": [3590000, 3990000],
+    "price": 3590000,
     "colors": ["gray", "light-green", "light-blue"],
     "rams": [4],
     "storages": [64, 128],
@@ -641,7 +641,7 @@
   {
     "id": "xiaomi-redmi-a2",
     "name": "Xiaomi Redmi A2",
-    "price": [2190000],
+    "price": 2190000,
     "colors": ["black", "light-blue", "light-green"],
     "rams": [2],
     "storages": [32],
@@ -650,7 +650,7 @@
   {
     "id": "xiaomi-redmi-note-12",
     "name": "Xiaomi Redmi Note 12",
-    "price": [4990000, 0, 5790000, 6490000],
+    "price": 4990000,
     "colors": ["gray", "light-blue", "light-green"],
     "rams": [4, 8],
     "storages": [128, 256],
@@ -659,7 +659,7 @@
   {
     "id": "xiaomi-redmi-note-12s",
     "name": "Xiaomi Redmi Note 12S",
-    "price": [6690000],
+    "price": 6690000,
     "colors": ["black", "light-blue", "light-green"],
     "rams": [8],
     "storages": [256],

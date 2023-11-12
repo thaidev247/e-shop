@@ -12,13 +12,27 @@
   </head>
   <body>
     <header></header>
-    <h2 style="margin: 1rem 0 0 1rem;"></h2>
-    <main class="grid-view">
-    </main>
+    <h2 style="margin: 1rem 0 0 1rem"></h2>
+    <div class="filter">
+      <div class="sort">
+        <label for="sort">Sắp xếp theo</label>
+        <select class="form-select" name="sort" id="sort">
+          <option value="1" selected>Tên (A - Z)</option>
+          <option value="2">Tên (Z - A)</option>
+          <option value="3">Giá (thấp đến cao)</option>
+          <option value="4">Giá (cao đến thấp)</option>
+        </select>
+      </div>
+    </div>
+    <main class="grid-view"></main>
     <footer></footer>
     <script src="/js/bootstrap.min.js"></script>
     <script src="/js/navbar-footer.js"></script>
     <script src="/script.js"></script>
     <script src="script.js"></script>
+    <script>
+      const sortOption = window.localStorage.getItem("sort");
+      document.querySelector(".sort select").value = sortOption || "1";
+    </script>
   </body>
 </html>
