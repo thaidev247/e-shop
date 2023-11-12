@@ -38,7 +38,7 @@ function generateHeaderAndFooter() {
   searchIcon.className = "fas fa-search";
   searchInput.type = "text";
   searchInput.placeholder = "Nhập tên sản phẩm...";
-  cartLink.href = "/gio-hang";
+  cartLink.href = "/gio-hang/";
   cartLink.className = "position-relative";
   cartIcon.className = "fas fa-cart-shopping";
   cartBadge.className =
@@ -49,8 +49,8 @@ function generateHeaderAndFooter() {
   signUpButton.textContent = "Đăng Ký";
   signInButton.className = "button button-primary";
   signInButton.textContent = "Đăng Nhập";
-  signUpLink.href = "/dang-ky";
-  signInLink.href = "/dang-nhap";
+  signUpLink.href = "/dang-ky/";
+  signInLink.href = "/dang-nhap/";
   drawerIcon.className = "fas fa-bars drawer-icon";
   drawerIcon.setAttribute("data-bs-toggle", "offcanvas");
   drawerIcon.setAttribute("data-bs-target", "#sidebar");
