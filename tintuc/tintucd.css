@@ -9,6 +9,7 @@
 }
 
 .tin1 {
+   float: left;
    position: relative ;
    left: 30px;
    top: 0%;
@@ -28,14 +29,15 @@
 .tin1 a:active{
    color : blue;
 }  
+.tinlink a:hover{
+   color: rgb(13, 181, 237);
+}
+.tinlink a:active{
+   color : blue;
+}  
 .tin1 p {
    font-size: small; 
 }
-
-
-
-
-
 
 .tin {
    max-width: 1000px;
@@ -63,6 +65,26 @@
    right: 200px;
 }
 
+ /*  dọc phải*/
  
+ 
+ 
+ .docphai {
+   float: right;
+   border: 1px solid red;
+   width: 500px;
+   height: 560px;
+   overflow: auto ;
+ }
+ #anhdocphai{
+   border-radius: 5px;
+   float: left;
+   width: 39%;
+   margin: 0px 15px;
+ }
+ .tinlink{
+   height: 100px;
+ }
+ .clear { clear: both }
 
        
