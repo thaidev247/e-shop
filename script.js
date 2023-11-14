@@ -22,32 +22,32 @@ function generateProducts(products = [], destination = "") {
     const addToCartIcon = document.createElement("i");
 
     productContainer.className = "product-container";
-    productImage.className = "product-image";
+    productImage.className = "w-100";
     productImage.src = product.image;
     productInfo.className = "product-info";
     productName.className = "product-name";
     productName.textContent = product.name;
     productPrice.className = "product-price";
     productPrice.textContent = product.price.toLocaleString("vi-VN") + "đ";
-    productColors.className = "flex w-full";
-    productRating.className = "flex w-full";
+    productColors.className = "d-flex w-100";
+    productRating.className = "d-flex w-100";
     ramAndStorage.className = "ram-storage";
     buyNowContainer.className = "buy-now-container";
-    buyNowButton.className = "button button-primary";
-    buyNowButton.textContent = "Mua Ngay";
+    buyNowButton.className = "btn btn-primary";
+    buyNowButton.innerHTML = "<span>Thêm vào</span>";
+    buyNowButton.id = product.id;
     addToCartContainer.className = "flex items-center";
     quanityInput.id = product.id + "-quanity";
-    quanityInput.className = "quanity-input";
+    quanityInput.className = "quanity-input h-100";
     quanityInput.type = "number";
     quanityInput.min = 1;
     quanityInput.max = 100;
     quanityInput.value = 1;
-    addToCartIcon.className = "fas fa-cart-plus add-to-cart";
-    addToCartIcon.id = product.id;
+    addToCartIcon.className = "fas fa-cart-plus text-white ms-2";
 
-    addToCartIcon.onclick = (event) => {
+    buyNowButton.onclick = function (event) {
       event.preventDefault();
-      addToCart(event.target.id);
+      addToCart(buyNowButton.id);
     };
 
     if (product.rams.length > 1) productRam.className = "button-group";
@@ -88,13 +88,11 @@ function generateProducts(products = [], destination = "") {
       star.style.fontSize = "1.2rem";
       productRating.appendChild(star);
     }
-
+    buyNowButton.appendChild(addToCartIcon);
     ramAndStorage.appendChild(productRam);
     ramAndStorage.appendChild(productStorage);
-    addToCartContainer.appendChild(quanityInput);
-    addToCartContainer.appendChild(addToCartIcon);
+    buyNowContainer.appendChild(quanityInput);
     buyNowContainer.appendChild(buyNowButton);
-    buyNowContainer.appendChild(addToCartContainer);
     productInfo.appendChild(productName);
     productInfo.appendChild(productPrice);
     productInfo.appendChild(ramAndStorage);
@@ -136,23 +134,6 @@ function addToCart(productId) {
 function updateCart() {
   const itemCount = Object.keys(window.localStorage).filter((key) => key.startsWith("cart")).length;
   document.querySelector(".cart-badge").textContent = itemCount > 0 ? itemCount : "";
-}
-
-function appendAlert(message, type, destination) {
-  document.querySelector(destination).innerHTML = "";
-  const wrapper = document.createElement("div");
-  wrapper.innerHTML = [
-    `<div id="add-cart-alert" class="alert alert-${type} alert-dismissible position-fixed role="alert">`,
-    `   <div>${message}</div>`,
-    '   <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>',
-    "</div>",
-  ].join("");
-
-  setTimeout(() => {
-    const al = new bootstrap.Alert("#add-cart-alert");
-    if (al) al.close();
-  }, 3000);
-  document.querySelector(destination).append(wrapper);
 }
 
 function sortProducts(products, sortBy, sortOrder) {

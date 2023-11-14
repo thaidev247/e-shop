@@ -120,7 +120,8 @@ input[type="text"]:focus {
   gap: 0.5rem;
 }
 
-.sort select, select:focus {
+.sort select,
+select:focus {
   display: inline-block;
   box-shadow: unset !important;
   border-color: var(--gray-200) !important;
@@ -194,6 +195,13 @@ input[type="text"]:focus {
 
 .buy-now-container button {
   width: -webkit-fill-available;
+  font-size: small;
+  padding-left: 2px;
+  padding-right: 2px;
+}
+
+.buy-now-container i {
+  padding-left: 0;
 }
 
 .quanity-input,
@@ -216,6 +224,10 @@ i.add-to-cart {
 @media (min-width: 800px) {
   main.grid-view {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .buy-now-container button {
+    font-size: medium;
   }
 }
 

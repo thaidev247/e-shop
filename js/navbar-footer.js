@@ -17,6 +17,7 @@ function generateHeaderAndFooter() {
   const signInButton = document.createElement("button");
   const signUpLink = document.createElement("a");
   const signInLink = document.createElement("a");
+  const avatarLink = document.createElement("a");
   const drawerIcon = document.createElement("i");
 
   // Sidebar
@@ -31,26 +32,33 @@ function generateHeaderAndFooter() {
 
   // Navbar
   navBrand.href = "/";
-  navBrand.className = "brand";
+  navBrand.className = "text-decoration-none text-primary fs-3 fw-bolder";
   navBrand.textContent = "E-Shop";
   navEnd.className = "nav-end";
   searchBox.className = "search-box";
   searchIcon.className = "fas fa-search";
-  searchInput.type = "text";
+  searchInput.type = "search";
   searchInput.placeholder = "Nhập tên sản phẩm...";
   cartLink.href = "/gio-hang/";
   cartLink.className = "position-relative";
-  cartIcon.className = "fas fa-cart-shopping";
+  cartIcon.className = "fas fa-cart-shopping text-primary";
   cartBadge.className =
     "cart-badge position-absolute top-0 start-100 translate-middle badge bg-danger border border-light rounded-circle";
   cartBadge.innerText = "1";
   navAccount.className = "nav-account";
-  signUpButton.className = "button button-ghost";
+  signUpButton.className = "btn btn-link text-decoration-none";
   signUpButton.textContent = "Đăng Ký";
-  signInButton.className = "button button-primary";
+  signInButton.className = "btn btn-primary";
   signInButton.textContent = "Đăng Nhập";
   signUpLink.href = "/dang-ky/";
   signInLink.href = "/dang-nhap/";
+  avatarLink.href = "/tai-khoan/"
+  avatarLink.innerHTML = `<img 
+                            src="https://avatars.githubusercontent.com/u/739984?v=4" 
+                            width="40" height="40" 
+                            style="border-radius: 50%; border: 2px solid var(--bs-primary);"
+                          >`;
+  avatarLink.className = "d-none";
   drawerIcon.className = "fas fa-bars drawer-icon";
   drawerIcon.setAttribute("data-bs-toggle", "offcanvas");
   drawerIcon.setAttribute("data-bs-target", "#sidebar");
@@ -73,6 +81,7 @@ function generateHeaderAndFooter() {
   signInLink.appendChild(signInButton);
   navAccount.appendChild(signUpLink);
   navAccount.appendChild(signInLink);
+  navAccount.appendChild(avatarLink);
   searchBox.appendChild(searchIcon);
   searchBox.appendChild(searchInput);
   cartLink.appendChild(cartIcon);
@@ -94,6 +103,12 @@ function generateHeaderAndFooter() {
 
   header.appendChild(navBar);
   footer.appendChild(footerStart);
+
+  if (window.localStorage.getItem("loggedInAccount")) {
+    signUpLink.classList.add("d-none");
+    signInLink.classList.add("d-none");
+    avatarLink.classList.remove("d-none");
+  }
 }
 
 function handleSearchSubmit(event) {

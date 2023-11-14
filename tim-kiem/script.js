@@ -15,7 +15,10 @@ function search(query = "") {
       document.querySelector("body h2").textContent = result.length
         ? "Kết quả cho: " + `"${query}"`
         : "Không có kết quả";
-      generateProducts(result, "main");
+      const sortOption = window.localStorage.getItem("sort");
+      reGenerateProducts(sortOption || "1", result);
+
+      document.querySelector(".sort select").value = sortOption || "1";
       document.querySelector(".sort select").addEventListener("change", (event) => {
         reGenerateProducts(event.target.value, result);
       });

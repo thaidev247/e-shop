@@ -17,7 +17,7 @@
       <div class="sort">
         <label for="sort">Sắp xếp theo</label>
         <select class="form-select" name="sort" id="sort">
-          <option value="1" selected>Tên (A - Z)</option>
+          <option value="1">Tên (A - Z)</option>
           <option value="2">Tên (Z - A)</option>
           <option value="3">Giá (thấp đến cao)</option>
           <option value="4">Giá (cao đến thấp)</option>
@@ -31,8 +31,7 @@
     <script src="/script.js"></script>
     <script src="script.js"></script>
     <script>
-      const sortOption = window.localStorage.getItem("sort");
-      document.querySelector(".sort select").value = sortOption || "1";
+      
     </script>
   </body>
 </html>

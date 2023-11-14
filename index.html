@@ -37,15 +37,15 @@
     <script src="js/navbar-footer.js"></script>
     <script src="script.js"></script>
     <script>
-      window.onload = () => {
-        const sortOption = window.localStorage.getItem("sort");
-        document.querySelector(".sort select").value = sortOption || "1";
-        getProducts().then((products) => {
-          reGenerateProducts(sortOption || "1", products);
-        });
+      const sortOption = window.localStorage.getItem("sort");
+      document.querySelector(".sort select").value = sortOption || "1";
+      getProducts().then((products) => {
+        reGenerateProducts(sortOption || "1", products);
+      });
+      updateCart();
+      window.onstorage = () => {
         updateCart();
       };
-      window.onstorage = () => updateCart();
     </script>
   </body>
 </html>
