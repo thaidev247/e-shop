@@ -100,6 +100,13 @@ function generateHeaderAndFooter() {
   navBar.appendChild(navEnd);
   sideBarHeader.appendChild(closeIcon);
   sideBarContainer.appendChild(sideBarHeader);
+  const sidebarAccount = document.createElement("div");
+  sidebarAccount.className = "d-flex w-100 mb-3";
+  sidebarAccount.appendChild(signUpLink.cloneNode(true));
+  sidebarAccount.appendChild(signInLink.cloneNode(true));
+  if (!window.localStorage.getItem("loggedInAccount")) {
+    sideBarContainer.appendChild(sidebarAccount);
+  }
   sideBarContainer.appendChild(searchBox.cloneNode(true));
   navBar.appendChild(sideBarContainer);
 
