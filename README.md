@@ -63,14 +63,14 @@
 - Tất cả sản phẩm
 - Bộ lọc (tuỳ chọn)
 
-:red_circle: 2. Đăng nhập (Vinh)
+:white_check_mark: 2. Đăng nhập (Vinh)
 
 - Tên người dùng / email
 - Mật khẩu
 - Quên mật khẩu
 - Chưa có tài khoản?
 
-:red_circle: 3. Đăng ký (Thiện)
+:white_check_mark: 3. Đăng ký (Thiện)
 
 - Tên người dùng
 - Email
@@ -90,7 +90,7 @@
 - Tổng thanh toán
 
 :red_circle: 5. Tin tức (Kiệt)  
-:red_circle: 6. Thông tin tài khoản (Thái)
+:white_check_mark: 6. Thông tin tài khoản (Thái)
 
 - Tên người dùng
 - Email
