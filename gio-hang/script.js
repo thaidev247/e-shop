@@ -1,3 +1,9 @@
+let items = Object.keys(window.localStorage)
+  .filter((key) => key.includes("cart"))
+  .map((key) => {
+    return { id: key.replace("cart-", ""), quanity: window.localStorage.getItem(key) };
+  });
+
 window.onstorage = () => {
   items = Object.keys(window.localStorage)
     .filter((key) => key.includes("cart"))
@@ -10,33 +16,35 @@ window.onstorage = () => {
 
 showCart();
 
-let items = Object.keys(window.localStorage)
-  .filter((key) => key.includes("cart"))
-  .map((key) => {
-    return { id: key.replace("cart-", ""), quanity: window.localStorage.getItem(key) };
-  });
-
 function showCart() {
-  document.querySelector("tbody").innerHTML = "";
-  document.querySelector("table").classList.add("d-table");
-  document.querySelector("table").classList.remove("d-none");
-  document.getElementById("clear-all").classList.add("d-flex");
-  document.getElementById("clear-all").classList.remove("d-none");
-  document.querySelector("main div").classList.remove("d-flex");
-  document.querySelector("main div").classList.add("d-none");
-  document.querySelector("#confirm-button").classList.add("d-block");
-  getProducts().then((products) => {
-    let totalPurchases = 0;
-    items.forEach((item, i) => {
-      const product = products.find((p) => p.id == item.id);
-      if (product) {
-        product.quanity = item.quanity;
-        createRow(i, product);
-        totalPurchases += product.quanity * product.price;
-      }
+  if (items.length === 0) {
+    document.querySelector("#clear-all").classList.add("d-none");
+    document.querySelector(
+      "main"
+    ).innerHTML = `<div class="d-flex justify-content-center mt-5">Không có sản phẩm nào</div>`;
+  } else {
+    document.querySelector("#clear-all").classList.remove("d-none");
+    document.querySelector("tbody").innerHTML = "";
+    document.querySelector("table").classList.add("d-table");
+    document.querySelector("table").classList.remove("d-none");
+    document.getElementById("clear-all").classList.add("d-flex");
+    document.getElementById("clear-all").classList.remove("d-none");
+    document.querySelector("main div").classList.remove("d-flex");
+    document.querySelector("main div").classList.add("d-none");
+    document.querySelector("#confirm-button").classList.add("d-block");
+    getProducts().then((products) => {
+      let totalPurchases = 0;
+      items.forEach((item, i) => {
+        const product = products.find((p) => p.id == item.id);
+        if (product) {
+          product.quanity = item.quanity;
+          createRow(i, product);
+          totalPurchases += product.quanity * product.price;
+        }
+      });
+      document.querySelector("#total-purchase").textContent = totalPurchases.toLocaleString("vi-VN") + "đ";
     });
-    document.querySelector("#total-purchase").textContent = totalPurchases.toLocaleString("vi-VN") + "đ";
-  });
+  }
 }
 
 function createRow(index, product) {
@@ -96,6 +104,18 @@ function clearCart() {
 
 function confirmPurchase(button) {
   if (items.length > 0) {
+    const history = items.map((item) => {
+      return { id: item.id, quanity: item.quanity, date: new Date().toLocaleDateString("vi-VN") };
+    });
+    const loggedInAccount = JSON.parse(window.localStorage.getItem(window.localStorage.getItem("loggedInAccount")));
+    if (loggedInAccount) {
+      const oldHistory = loggedInAccount.history;
+      if (oldHistory) {
+        history.unshift(...oldHistory);
+      }
+      loggedInAccount.history = history;
+      window.localStorage.setItem(loggedInAccount.email, JSON.stringify(loggedInAccount));
+    }
     clearCart();
     document.querySelector("table").classList.add("d-none");
     document.getElementById("clear-all").classList.add("d-none");
@@ -105,6 +125,7 @@ function confirmPurchase(button) {
     button.classList.add("d-none");
   }
 }
+
 async function getProducts() {
   return fetch("/assets/database/database.json").then((res) => res.json());
 }

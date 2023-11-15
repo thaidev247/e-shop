@@ -1,20 +1,50 @@
 <!DOCTYPE html>
 <html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Thông tin tài khoản</title>
     <link rel="stylesheet" href="/css/bootstrap.min.css" />
     <link rel="stylesheet" href="/css/fontawesome.all.min.css" />
     <link rel="stylesheet" href="/css/global.css" />
-    <link rel="stylesheet" href="/css/navbar-footer.css">
-</head>
-<body>
+    <link rel="stylesheet" href="/css/navbar-footer.css" />
+  </head>
+  <body>
     <header></header>
-    <main></main>
+    <main>
+      <div class="mx-auto bg-white w-75 mt-5 rounded-3 shadow p-4 d-flex flex-column align-items-center">
+        <h3><b>Thông tin tài khoản</b></h3>
+        <div class="d-flex justify-content-between w-100">
+          <div id="account-info"></div>
+          <img
+            id="avatar"
+            class="rounded-pill border border-2 border-primary d-none"
+            src="https://avatars.githubusercontent.com/u/739984?v=4"
+            alt="Avatar"
+            width="100"
+            height="100"
+          />
+        </div>
+      </div>
+      <div class="table-responsive d-grid w-75 mx-auto bg-white rounded-3 my-5 shadow p-4">
+        <h3 class="mx-auto"><b>Lịch sử mua hàng</b></h3>
+        <table class="table table-striped table-bordered">
+          <thead>
+            <tr>
+              <th scope="col">STT</th>
+              <th scope="col">Tên sản phẩm</th>
+              <th scope="col">Số lượng</th>
+              <th scope="col">Ngày mua hàng</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+          <tfoot></tfoot>
+        </table>
+      </div>
+    </main>
     <footer></footer>
     <script src="/js/bootstrap.min.js"></script>
     <script src="/js/navbar-footer.js"></script>
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
