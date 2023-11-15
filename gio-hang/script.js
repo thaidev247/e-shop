@@ -105,7 +105,7 @@ function clearCart() {
 function confirmPurchase(button) {
   if (items.length > 0) {
     const history = items.map((item) => {
-      return { id: item.id, quanity: item.quanity, date: new Date().toLocaleDateString("vi-VN") };
+      return { id: item.id, quanity: item.quanity, date: new Date().toISOString() };
     });
     const loggedInAccount = JSON.parse(window.localStorage.getItem(window.localStorage.getItem("loggedInAccount")));
     if (loggedInAccount) {
