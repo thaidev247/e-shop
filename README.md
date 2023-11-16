@@ -89,7 +89,7 @@
   - Thành tiền
 - Tổng thanh toán
 
-:red_circle: 5. Tin tức (Kiệt)  
+:white_check_mark: 5. Tin tức (Kiệt)  
 :white_check_mark: 6. Thông tin tài khoản (Thái)
 
 - Tên người dùng

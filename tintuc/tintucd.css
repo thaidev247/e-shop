@@ -3,6 +3,7 @@
    max-width: 100%  ;
    border : 2px solid black;
    margin: 25px 100px;
+   border-radius: 5px;
 }
 #h2 {
    padding-left: 30px   ;
@@ -67,11 +68,9 @@
 
  /*  dọc phải*/
  
- 
- 
  .docphai {
    float: right;
-   border: 1px solid red;
+   
    width: 500px;
    height: 560px;
    overflow: auto ;
@@ -87,4 +86,4 @@
  }
  .clear { clear: both }
 
-       
+ 
