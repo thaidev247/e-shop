@@ -1,9 +1,9 @@
 .hometin {
    display: block ;
-   max-width: 100%  ;
+   max-width: 1300px  ;
    border : 2px solid black;
-   margin: 25px 100px;
-   border-radius: 5px;
+   margin: auto;
+   border-radius: 5px;  
 }
 #h2 {
    padding-left: 30px   ;
@@ -86,4 +86,13 @@
  }
  .clear { clear: both }
 
- 
+ /*@media screen and (max-width:600px) {
+   .docphai {
+     width: 100%;
+     float: none ; 
+   }
+   .hometin {
+     width: 800px;
+     float: none; 
+   }
+ }
