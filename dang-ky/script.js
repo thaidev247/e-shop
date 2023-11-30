@@ -1,7 +1,8 @@
 function onFormSubmit(form, event) {
+  const lang = window.localStorage.getItem("lang");
   event.preventDefault();
   if (!form.terms.checked) {
-    alert("Vui lòng đồng ý các Điều khoản và Chính sách");
+    alert(lang === "vi-VN" ? "Vui lòng đồng ý các Điều khoản và Chính sách bảo mật" : "Please agree to the Terms Of Use & Privacy Policy");
     return;
   }
   const newAccount = {
@@ -15,7 +16,7 @@ function onFormSubmit(form, event) {
   const rePassword = form.rePassword.value;
 
   if (window.localStorage.getItem(newAccount.email)) {
-    alert("Tài khoản đã tồn tại!");
+    alert(lang === "vi-VN" ? "Tài khoản đã tồn tại!" : "Account already exists!");
     form.reset();
     return;
   } else {
@@ -25,7 +26,7 @@ function onFormSubmit(form, event) {
       window.localStorage.setItem("loggedInAccount", newAccount.email);
       window.location.href = "/";
     } else {
-      alert("Mật khẩu không khớp!");
+      alert(lang === "vi-VN" ? "Mật khẩu không khớp!" : "Password does not match!");
     }
   }
 }

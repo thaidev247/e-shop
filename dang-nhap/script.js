@@ -5,17 +5,18 @@ function onFormSubmit(form, event) {
     password: form.password.value,
   };
 
+  const lang = window.localStorage.getItem("lang");
+
   if (!window.localStorage.getItem(account.email)) {
-    alert("Tài khoản không tồn tại!");
+    alert(lang === "vi-VN" ? "Tài khoản không tồn tại!" : "Account does not exist!");
     return;
   } else {
-    const savedAccountString = window.localStorage.getItem(account.email);
-    const savedAcount = JSON.parse(savedAccountString);
+    const savedAcount = JSON.parse(window.localStorage.getItem(account.email));
     if (savedAcount.password === account.password) {
       window.localStorage.setItem("loggedInAccount", account.email);
       window.location.href = "/"
     } else {
-        alert("Mật khẩu không đúng!");
+        alert(lang === "vi-VN" ?"Mật khẩu không đúng!" : "Password is incorrect!");
     }
   }
 }
