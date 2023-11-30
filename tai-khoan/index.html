@@ -8,18 +8,20 @@
     <link rel="stylesheet" href="/css/fontawesome.all.min.css" />
     <link rel="stylesheet" href="/css/global.css" />
     <link rel="stylesheet" href="/css/navbar-footer.css" />
+    <script src="/js/jquery-3.7.1.min.js"></script>
+    <script src="/js/locale.js"></script>
   </head>
   <body>
     <header></header>
     <main>
       <div class="mx-auto bg-white w-75 mt-5 rounded-3 shadow p-4 d-flex flex-column align-items-center overflow-x-scroll">
-        <h3><b>Thông tin tài khoản</b></h3>
+        <h3><b class="locale" id="account-info"></b></h3>
         <div class="d-flex justify-content-between w-100">
-          <div id="account-info"></div>
+          <div id="info"></div>
           <img
             id="avatar"
             class="rounded-pill border border-2 border-primary d-none"
-            src="https://avatars.githubusercontent.com/u/739984?v=4"
+            src="/assets/images/others/avatar.jpg"
             alt="Avatar"
             width="100"
             height="100"
@@ -27,14 +29,14 @@
         </div>
       </div>
       <div class="table-responsive d-grid w-75 mx-auto bg-white rounded-3 my-5 shadow p-4">
-        <h3 class="mx-auto"><b>Lịch sử mua hàng</b></h3>
+        <h3 class="mx-auto"><b class="locale" id="history"></b></h3>
         <table class="table table-striped table-bordered">
           <thead>
             <tr>
-              <th scope="col">STT</th>
-              <th scope="col">Tên sản phẩm</th>
-              <th scope="col">Số lượng</th>
-              <th scope="col">Ngày mua hàng</th>
+              <th scope="col" class="locale" id="no"></th>
+              <th scope="col" class="locale" id="product-name"></th>
+              <th scope="col" class="locale" id="product-quantity"></th>
+              <th scope="col" class="locale" id="buy-date"></th>
             </tr>
           </thead>
           <tbody></tbody>
@@ -46,5 +48,8 @@
     <script src="/js/bootstrap.min.js"></script>
     <script src="/js/navbar-footer.js"></script>
     <script src="script.js"></script>
+    <script>
+      updateText();
+    </script>
   </body>
 </html>

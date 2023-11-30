@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title class="locale" id="new-products">E-Shop</title>
+    <link rel="stylesheet" href="/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="/css/fontawesome.all.min.css" />
+    <link rel="stylesheet" href="/css/global.css" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/css/navbar-footer.css" />
+    <script src="/js/jquery-3.7.1.min.js"></script>
+    <script src="/js/locale.js"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header></header>
+    <!-- Main Content -->
+    <div class="filter">
+      <div class="sort">
+        <label for="sort" id="sort-by" class="locale"></label>
+        <select
+          class="form-select"
+          name="sort"
+          id="sort"
+          onchange="{
+            getProducts().then(products => {
+              products = getRandomItems(products, 10);
+              reGenerateProducts(event.target.value, products);
+            });
+            updateText();
+          }"
+        >
+          <option value="1" id="name-asc" class="locale"></option>
+          <option value="2" id="name-desc" class="locale"></option>
+          <option value="3" id="price-asc" class="locale"></option>
+          <option value="4" id="price-desc" class="locale"></option>
+        </select>
+      </div>
+    </div>
+    <main class="grid-view"></main>
+    <!-- Footer -->
+    <footer></footer>
+    <script src="/script.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+    <script src="/js/navbar-footer.js"></script>
+    <script>
+      const sortOption = window.localStorage.getItem("sort");
+      document.querySelector(".sort select").value = sortOption || "1";
+      getProducts().then((products) => {
+        products = getRandomItems(products, 10);
+        reGenerateProducts(sortOption || "1", products);
+      });
+      updateText();
+
+      function getRandomItems(array, n) {
+        const shuffled = array.slice().sort(() => 0.5 - Math.random());
+        return shuffled.slice(0, n);
+      }
+    </script>
+  </body>
+</html>

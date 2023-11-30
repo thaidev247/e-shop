@@ -5,7 +5,7 @@
   align-items: center;
 }
 
-#clear-all {
+#clear-all-container {
   display: flex;
   width: 100%;
   align-items: center;
@@ -33,7 +33,7 @@ td {
     padding: 0 3rem 3rem;
   }
 
-  #clear-all {
+  #clear-all-container {
     padding: 1rem 3rem;
   }
 }

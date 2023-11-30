@@ -82,6 +82,10 @@ footer {
   cursor: pointer;
 }
 
+.dropdown-toggle::after {
+  content: none;
+}
+
 .nav-account {
   display: none;
   align-items: center;

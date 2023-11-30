@@ -6,7 +6,7 @@
     "colors": ["black", "white", "purple", "green"],
     "rams": [4],
     "storages": [64, 128],
-    "image": "/assets/images/apple-iphone-11.png"
+    "image": "/assets/images/phones/apple-iphone-11.png"
   },
   {
     "id": "apple-iphone-12",
@@ -15,7 +15,7 @@
     "colors": ["black", "white", "purple", "green", "blue", "red"],
     "rams": [4],
     "storages": [64, 128],
-    "image": "/assets/images/apple-iphone-12.png"
+    "image": "/assets/images/phones/apple-iphone-12.png"
   },
   {
     "id": "apple-iphone-13",
@@ -24,7 +24,7 @@
     "colors": ["black", "white", "green", "blue", "pink"],
     "rams": [4],
     "storages": [128, 256],
-    "image": "/assets/images/apple-iphone-13.png"
+    "image": "/assets/images/phones/apple-iphone-13.png"
   },
   {
     "id": "apple-iphone-14",
@@ -33,7 +33,7 @@
     "colors": ["black", "white", "light-purple", "yellow", "blue"],
     "rams": [6],
     "storages": [128, 256],
-    "image": "/assets/images/apple-iphone-14.png"
+    "image": "/assets/images/phones/apple-iphone-14.png"
   },
   {
     "id": "apple-iphone-14-plus",
@@ -42,7 +42,7 @@
     "colors": ["black", "white", "light-purple", "yellow", "blue"],
     "rams": [6],
     "storages": [128, 256],
-    "image": "/assets/images/apple-iphone-14-plus.png"
+    "image": "/assets/images/phones/apple-iphone-14-plus.png"
   },
   {
     "id": "apple-iphone-14-pro",
@@ -51,7 +51,7 @@
     "colors": ["black", "purple", "yellow", "silver"],
     "rams": [6],
     "storages": [128, 256, 512],
-    "image": "/assets/images/apple-iphone-14-pro.png"
+    "image": "/assets/images/phones/apple-iphone-14-pro.png"
   },
   {
     "id": "apple-iphone-14-pro-max",
@@ -60,7 +60,7 @@
     "colors": ["black", "purple", "yellow", "silver"],
     "rams": [6],
     "storages": [128, 256, 512, 1024],
-    "image": "/assets/images/apple-iphone-14-pro-max.png"
+    "image": "/assets/images/phones/apple-iphone-14-pro-max.png"
   },
   {
     "id": "apple-iphone-15",
@@ -69,7 +69,7 @@
     "colors": ["black", "light-pink", "light-yellow", "light-blue"],
     "rams": [6],
     "storages": [128, 256],
-    "image": "/assets/images/apple-iphone-15.png"
+    "image": "/assets/images/phones/apple-iphone-15.png"
   },
   {
     "id": "apple-iphone-15-plus",
@@ -78,7 +78,7 @@
     "colors": ["black", "light-pink", "light-yellow", "light-blue"],
     "rams": [6],
     "storages": [128, 256, 512],
-    "image": "/assets/images/apple-iphone-15-plus.png"
+    "image": "/assets/images/phones/apple-iphone-15-plus.png"
   },
   {
     "id": "apple-iphone-15-pro",
@@ -87,7 +87,7 @@
     "colors": ["black", "blue", "neutral", "white"],
     "rams": [8],
     "storages": [128, 256, 512, 1024],
-    "image": "/assets/images/apple-iphone-15-pro.png"
+    "image": "/assets/images/phones/apple-iphone-15-pro.png"
   },
   {
     "id": "apple-iphone-15-pro-max",
@@ -96,7 +96,7 @@
     "colors": ["black", "blue", "neutral", "white"],
     "rams": [8],
     "storages": [256, 512, 1024],
-    "image": "/assets/images/apple-iphone-15-pro-max.png"
+    "image": "/assets/images/phones/apple-iphone-15-pro-max.png"
   },
   {
     "id": "oppo-a17",
@@ -105,7 +105,7 @@
     "colors": ["black", "blue"],
     "rams": [4],
     "storages": [64],
-    "image": "/assets/images/oppo-a17.png"
+    "image": "/assets/images/phones/oppo-a17.png"
   },
   {
     "id": "oppo-a17k",
@@ -114,7 +114,7 @@
     "colors": ["yellow", "blue"],
     "rams": [3],
     "storages": [64],
-    "image": "/assets/images/oppo-a17k.png"
+    "image": "/assets/images/phones/oppo-a17k.png"
   },
   {
     "id": "oppo-a18",
@@ -123,7 +123,7 @@
     "colors": ["black", "blue"],
     "rams": [4],
     "storages": [64, 128],
-    "image": "/assets/images/oppo-a18.png"
+    "image": "/assets/images/phones/oppo-a18.png"
   },
   {
     "id": "oppo-a38",
@@ -132,7 +132,7 @@
     "colors": ["black", "yellow"],
     "rams": [4],
     "storages": [128],
-    "image": "/assets/images/oppo-a38.png"
+    "image": "/assets/images/phones/oppo-a38.png"
   },
   {
     "id": "oppo-a57",
@@ -141,7 +141,7 @@
     "colors": ["black", "yellow", "green"],
     "rams": [4],
     "storages": [128],
-    "image": "/assets/images/oppo-a57.png"
+    "image": "/assets/images/phones/oppo-a57.png"
   },
   {
     "id": "oppo-a58",
@@ -150,7 +150,7 @@
     "colors": ["black", "light-blue"],
     "rams": [6, 8],
     "storages": [128],
-    "image": "/assets/images/oppo-a58.png"
+    "image": "/assets/images/phones/oppo-a58.png"
   },
   {
     "id": "oppo-a77s",
@@ -159,7 +159,7 @@
     "colors": ["black", "light-blue"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/oppo-a77s.png"
+    "image": "/assets/images/phones/oppo-a77s.png"
   },
   {
     "id": "oppo-a78",
@@ -168,7 +168,7 @@
     "colors": ["black", "green"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/oppo-a78.png"
+    "image": "/assets/images/phones/oppo-a78.png"
   },
   {
     "id": "oppo-a98",
@@ -177,7 +177,7 @@
     "colors": ["black", "green"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/oppo-a98.png"
+    "image": "/assets/images/phones/oppo-a98.png"
   },
   {
     "id": "oppo-find-n2-flip",
@@ -186,7 +186,7 @@
     "colors": ["black", "purple"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/oppo-find-n2-flip.png"
+    "image": "/assets/images/phones/oppo-find-n2-flip.png"
   },
   {
     "id": "oppo-find-x5-pro",
@@ -195,7 +195,7 @@
     "colors": ["white"],
     "rams": [12],
     "storages": [256],
-    "image": "/assets/images/oppo-find-x5-pro.png"
+    "image": "/assets/images/phones/oppo-find-x5-pro.png"
   },
   {
     "id": "oppo-reno7",
@@ -204,7 +204,7 @@
     "colors": ["blue"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/oppo-reno7.png"
+    "image": "/assets/images/phones/oppo-reno7.png"
   },
   {
     "id": "oppo-reno7-z",
@@ -213,7 +213,7 @@
     "colors": ["black"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/oppo-reno7-z.png"
+    "image": "/assets/images/phones/oppo-reno7-z.png"
   },
   {
     "id": "oppo-reno8-t",
@@ -222,7 +222,7 @@
     "colors": ["black", "orange"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/oppo-reno8-t.png"
+    "image": "/assets/images/phones/oppo-reno8-t.png"
   },
   {
     "id": "oppo-reno10",
@@ -231,7 +231,7 @@
     "colors": ["blue", "gray"],
     "rams": [8],
     "storages": [128, 256],
-    "image": "/assets/images/oppo-reno10.png"
+    "image": "/assets/images/phones/oppo-reno10.png"
   },
   {
     "id": "oppo-reno10-pro",
@@ -240,7 +240,7 @@
     "colors": ["purple", "gray"],
     "rams": [12],
     "storages": [256],
-    "image": "/assets/images/oppo-reno10-pro.png"
+    "image": "/assets/images/phones/oppo-reno10-pro.png"
   },
   {
     "id": "oppo-reno10-pro-plus",
@@ -249,7 +249,7 @@
     "colors": ["purple", "gray"],
     "rams": [12],
     "storages": [256],
-    "image": "/assets/images/oppo-reno10-pro-plus.png"
+    "image": "/assets/images/phones/oppo-reno10-pro-plus.png"
   },
   {
     "id": "realme-10",
@@ -258,7 +258,7 @@
     "colors": ["black", "white"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/realme-10.png"
+    "image": "/assets/images/phones/realme-10.png"
   },
   {
     "id": "realme-11",
@@ -267,7 +267,7 @@
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128, 256],
-    "image": "/assets/images/realme-11.png"
+    "image": "/assets/images/phones/realme-11.png"
   },
   {
     "id": "realme-11-pro",
@@ -276,7 +276,7 @@
     "colors": ["light-green", "white"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/realme-11-pro.png"
+    "image": "/assets/images/phones/realme-11-pro.png"
   },
   {
     "id": "realme-11-pro-plus",
@@ -285,7 +285,7 @@
     "colors": ["white"],
     "rams": [12],
     "storages": [512],
-    "image": "/assets/images/realme-11-pro-plus.png"
+    "image": "/assets/images/phones/realme-11-pro-plus.png"
   },
   {
     "id": "realme-c30s",
@@ -294,7 +294,7 @@
     "colors": ["black", "blue"],
     "rams": [3],
     "storages": [64],
-    "image": "/assets/images/realme-c30s.png"
+    "image": "/assets/images/phones/realme-c30s.png"
   },
   {
     "id": "realme-c51",
@@ -303,7 +303,7 @@
     "colors": ["black", "light-blue"],
     "rams": [4],
     "storages": [64, 128],
-    "image": "/assets/images/realme-c51.png"
+    "image": "/assets/images/phones/realme-c51.png"
   },
   {
     "id": "realme-c53",
@@ -312,7 +312,7 @@
     "colors": ["black", "yellow"],
     "rams": [6],
     "storages": [128, 256],
-    "image": "/assets/images/realme-c53.png"
+    "image": "/assets/images/phones/realme-c53.png"
   },
   {
     "id": "samsung-galaxy-a04",
@@ -321,7 +321,7 @@
     "colors": ["brown", "black", "dark-green"],
     "rams": [4],
     "storages": [32, 64],
-    "image": "/assets/images/samsung-galaxy-a04.png"
+    "image": "/assets/images/phones/samsung-galaxy-a04.png"
   },
   {
     "id": "samsung-galaxy-a04s",
@@ -330,7 +330,7 @@
     "colors": ["brown", "black", "dark-green"],
     "rams": [4],
     "storages": [64],
-    "image": "/assets/images/samsung-galaxy-a04s.png"
+    "image": "/assets/images/phones/samsung-galaxy-a04s.png"
   },
   {
     "id": "samsung-galaxy-a05",
@@ -339,7 +339,7 @@
     "colors": ["black", "white", "light-green"],
     "rams": [4, 6],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-a05.png"
+    "image": "/assets/images/phones/samsung-galaxy-a05.png"
   },
   {
     "id": "samsung-galaxy-a05s",
@@ -348,7 +348,7 @@
     "colors": ["black", "white", "light-green"],
     "rams": [4, 6],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-a05s.png"
+    "image": "/assets/images/phones/samsung-galaxy-a05s.png"
   },
   {
     "id": "samsung-galaxy-a14",
@@ -357,7 +357,7 @@
     "colors": ["black", "silver", "red"],
     "rams": [4, 6],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-a14.png"
+    "image": "/assets/images/phones/samsung-galaxy-a14.png"
   },
   {
     "id": "samsung-galaxy-a24",
@@ -366,7 +366,7 @@
     "colors": ["black", "light-green"],
     "rams": [6, 8],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-a24.png"
+    "image": "/assets/images/phones/samsung-galaxy-a24.png"
   },
   {
     "id": "samsung-galaxy-a34",
@@ -375,7 +375,7 @@
     "colors": ["black", "light-green", "silver"],
     "rams": [8],
     "storages": [128, 256],
-    "image": "/assets/images/samsung-galaxy-a34.png"
+    "image": "/assets/images/phones/samsung-galaxy-a34.png"
   },
   {
     "id": "samsung-galaxy-a54",
@@ -384,7 +384,7 @@
     "colors": ["black", "light-green", "purple"],
     "rams": [8],
     "storages": [128, 256],
-    "image": "/assets/images/samsung-galaxy-a54.png"
+    "image": "/assets/images/phones/samsung-galaxy-a54.png"
   },
   {
     "id": "samsung-galaxy-m34",
@@ -393,7 +393,7 @@
     "colors": ["light-green", "dark-blue"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-m34.png"
+    "image": "/assets/images/phones/samsung-galaxy-m34.png"
   },
   {
     "id": "samsung-galaxy-m54",
@@ -402,7 +402,7 @@
     "colors": ["silver", "dark-blue"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/samsung-galaxy-m54.png"
+    "image": "/assets/images/phones/samsung-galaxy-m54.png"
   },
   {
     "id": "samsung-galaxy-s21-fe",
@@ -411,7 +411,7 @@
     "colors": ["white", "dark-gray", "light-green", "light-purple"],
     "rams": [6],
     "storages": [128, 256],
-    "image": "/assets/images/samsung-galaxy-s21-fe.png"
+    "image": "/assets/images/phones/samsung-galaxy-s21-fe.png"
   },
   {
     "id": "samsung-galaxy-s22-ultra",
@@ -420,7 +420,7 @@
     "colors": ["black", "dark-green", "red"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-s22-ultra.png"
+    "image": "/assets/images/phones/samsung-galaxy-s22-ultra.png"
   },
   {
     "id": "samsung-galaxy-s23",
@@ -429,7 +429,7 @@
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-s23.png"
+    "image": "/assets/images/phones/samsung-galaxy-s23.png"
   },
   {
     "id": "samsung-galaxy-s23-fe",
@@ -438,7 +438,7 @@
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/samsung-galaxy-s23-fe.png"
+    "image": "/assets/images/phones/samsung-galaxy-s23-fe.png"
   },
   {
     "id": "samsung-galaxy-s23-plus",
@@ -447,7 +447,7 @@
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8],
     "storages": [256, 512],
-    "image": "/assets/images/samsung-galaxy-s23-plus.png"
+    "image": "/assets/images/phones/samsung-galaxy-s23-plus.png"
   },
   {
     "id": "samsung-galaxy-s23-ultra",
@@ -456,7 +456,7 @@
     "colors": ["black", "cream", "light-purple", "light-green"],
     "rams": [8, 12],
     "storages": [256, 512, 1024],
-    "image": "/assets/images/samsung-galaxy-s23-ultra.png"
+    "image": "/assets/images/phones/samsung-galaxy-s23-ultra.png"
   },
   {
     "id": "samsung-galaxy-z-flip4",
@@ -465,7 +465,7 @@
     "colors": ["light-blue", "gray"],
     "rams": [8],
     "storages": [128, 512],
-    "image": "/assets/images/samsung-galaxy-z-flip4.png"
+    "image": "/assets/images/phones/samsung-galaxy-z-flip4.png"
   },
   {
     "id": "samsung-galaxy-z-flip5",
@@ -474,7 +474,7 @@
     "colors": ["light-purple", "gray", "light-yellow"],
     "rams": [8],
     "storages": [128, 512],
-    "image": "/assets/images/samsung-galaxy-z-flip5.png"
+    "image": "/assets/images/phones/samsung-galaxy-z-flip5.png"
   },
   {
     "id": "samsung-galaxy-z-fold4",
@@ -483,7 +483,7 @@
     "colors": ["light-green", "cream", "black"],
     "rams": [12],
     "storages": [256, 512],
-    "image": "/assets/images/samsung-galaxy-z-fold4.png"
+    "image": "/assets/images/phones/samsung-galaxy-z-fold4.png"
   },
   {
     "id": "samsung-galaxy-z-fold5",
@@ -492,7 +492,7 @@
     "colors": ["light-blue", "cream", "black"],
     "rams": [12],
     "storages": [256, 512, 1024],
-    "image": "/assets/images/samsung-galaxy-z-fold5.png"
+    "image": "/assets/images/phones/samsung-galaxy-z-fold5.png"
   },
   {
     "id": "vivo-v25",
@@ -501,7 +501,7 @@
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/vivo-v25.png"
+    "image": "/assets/images/phones/vivo-v25.png"
   },
   {
     "id": "vivo-v25e",
@@ -510,7 +510,7 @@
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/vivo-v25e.png"
+    "image": "/assets/images/phones/vivo-v25e.png"
   },
   {
     "id": "vivo-v25-pro",
@@ -519,7 +519,7 @@
     "colors": ["black", "blue"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/vivo-v25-pro.png"
+    "image": "/assets/images/phones/vivo-v25-pro.png"
   },
   {
     "id": "vivo-v27e",
@@ -528,7 +528,7 @@
     "colors": ["black", "light-purple"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/vivo-v27e.png"
+    "image": "/assets/images/phones/vivo-v27e.png"
   },
   {
     "id": "vivo-v29",
@@ -537,7 +537,7 @@
     "colors": ["black", "light-purple"],
     "rams": [12],
     "storages": [256],
-    "image": "/assets/images/vivo-v29.png"
+    "image": "/assets/images/phones/vivo-v29.png"
   },
   {
     "id": "vivo-v29e",
@@ -546,7 +546,7 @@
     "colors": ["black", "light-purple"],
     "rams": [8, 12],
     "storages": [256],
-    "image": "/assets/images/vivo-v29e.png"
+    "image": "/assets/images/phones/vivo-v29e.png"
   },
   {
     "id": "vivo-y02s",
@@ -555,7 +555,7 @@
     "colors": ["black", "light-blue"],
     "rams": [3],
     "storages": [64],
-    "image": "/assets/images/vivo-y02s.png"
+    "image": "/assets/images/phones/vivo-y02s.png"
   },
   {
     "id": "vivo-y02t",
@@ -564,7 +564,7 @@
     "colors": ["black", "light-blue"],
     "rams": [4],
     "storages": [64],
-    "image": "/assets/images/vivo-y02t.png"
+    "image": "/assets/images/phones/vivo-y02t.png"
   },
   {
     "id": "vivo-y16",
@@ -573,7 +573,7 @@
     "colors": ["black", "yellow"],
     "rams": [4],
     "storages": [64],
-    "image": "/assets/images/vivo-y16.png"
+    "image": "/assets/images/phones/vivo-y16.png"
   },
   {
     "id": "vivo-y22s",
@@ -582,7 +582,7 @@
     "colors": ["light-blue", "dark-blue"],
     "rams": [4, 8],
     "storages": [128],
-    "image": "/assets/images/vivo-y22s.png"
+    "image": "/assets/images/phones/vivo-y22s.png"
   },
   {
     "id": "vivo-y35",
@@ -591,7 +591,7 @@
     "colors": ["black", "yellow"],
     "rams": [8],
     "storages": [128],
-    "image": "/assets/images/vivo-y35.png"
+    "image": "/assets/images/phones/vivo-y35.png"
   },
   {
     "id": "vivo-y36",
@@ -600,7 +600,7 @@
     "colors": ["black", "light-green"],
     "rams": [8],
     "storages": [128, 256],
-    "image": "/assets/images/vivo-y36.png"
+    "image": "/assets/images/phones/vivo-y36.png"
   },
   {
     "id": "xiaomi-12",
@@ -609,7 +609,7 @@
     "colors": ["gray", "light-blue", "light-purple"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/xiaomi-12.png"
+    "image": "/assets/images/phones/xiaomi-12.png"
   },
   {
     "id": "xiaomi-13-lite",
@@ -618,7 +618,7 @@
     "colors": ["black", "light-blue"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/xiaomi-13-lite.png"
+    "image": "/assets/images/phones/xiaomi-13-lite.png"
   },
   {
     "id": "xiaomi-redmi-12",
@@ -627,7 +627,7 @@
     "colors": ["silver", "black", "light-blue"],
     "rams": [4, 8],
     "storages": [128],
-    "image": "/assets/images/xiaomi-redmi-12.png"
+    "image": "/assets/images/phones/xiaomi-redmi-12.png"
   },
   {
     "id": "xiaomi-redmi-12c",
@@ -636,7 +636,7 @@
     "colors": ["gray", "light-green", "light-blue"],
     "rams": [4],
     "storages": [64, 128],
-    "image": "/assets/images/xiaomi-redmi-12c.png"
+    "image": "/assets/images/phones/xiaomi-redmi-12c.png"
   },
   {
     "id": "xiaomi-redmi-a2",
@@ -645,7 +645,7 @@
     "colors": ["black", "light-blue", "light-green"],
     "rams": [2],
     "storages": [32],
-    "image": "/assets/images/xiaomi-redmi-a2.png"
+    "image": "/assets/images/phones/xiaomi-redmi-a2.png"
   },
   {
     "id": "xiaomi-redmi-note-12",
@@ -654,7 +654,7 @@
     "colors": ["gray", "light-blue", "light-green"],
     "rams": [4, 8],
     "storages": [128, 256],
-    "image": "/assets/images/xiaomi-redmi-note-12.png"
+    "image": "/assets/images/phones/xiaomi-redmi-note-12.png"
   },
   {
     "id": "xiaomi-redmi-note-12s",
@@ -663,6 +663,6 @@
     "colors": ["black", "light-blue", "light-green"],
     "rams": [8],
     "storages": [256],
-    "image": "/assets/images/xiaomi-redmi-note-12s.png"
+    "image": "/assets/images/phones/xiaomi-redmi-note-12s.png"
   }
 ]

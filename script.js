@@ -1,9 +1,10 @@
 async function getProducts() {
-  return fetch("/assets/database/database.json").then((res) => res.json());
+  return fetch("/assets/jsons/database.json").then((res) => res.json());
 }
 
 function generateProducts(products = [], destination = "") {
   document.querySelector(destination).innerHTML = "";
+  const lang = window.localStorage.getItem("lang");
   products.forEach((product) => {
     const productContainer = document.createElement("div");
     const productImage = document.createElement("img");
@@ -28,13 +29,14 @@ function generateProducts(products = [], destination = "") {
     productName.className = "product-name";
     productName.textContent = product.name;
     productPrice.className = "product-price";
-    productPrice.textContent = product.price.toLocaleString("vi-VN") + "đ";
+    productPrice.textContent =
+      lang === "vi-VN" ? product.price.toLocaleString(lang) + "đ" : toUSCurrency(product.price);
     productColors.className = "d-flex w-100";
     productRating.className = "d-flex w-100";
     ramAndStorage.className = "ram-storage";
     buyNowContainer.className = "buy-now-container";
     buyNowButton.className = "btn btn-primary";
-    buyNowButton.innerHTML = "<span>Thêm vào</span>";
+    buyNowButton.innerHTML = `<span id="add-to" class="locale"></span>`;
     buyNowButton.id = product.id;
     addToCartContainer.className = "flex items-center";
     quanityInput.id = product.id + "-quanity";
@@ -118,6 +120,7 @@ function reGenerateProducts(sortOptions, products) {
     case "4":
       return generateProducts(sortProducts(products, "price", "desc"), "main");
   }
+  updateText("en-US");
 }
 
 function addToCart(productId) {
@@ -148,3 +151,14 @@ function sortProducts(products, sortBy, sortOrder) {
     }
   });
 }
+
+function toUSCurrency(input) {
+  input = parseInt(input);
+  input /= 24260;
+  return "$" + Math.round(input).toLocaleString("en-US");
+}
+
+updateCart();
+window.onstorage = () => {
+  updateCart();
+};

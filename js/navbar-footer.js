@@ -4,7 +4,9 @@ function generateHeaderAndFooter() {
 
   // Navbar
   const navBar = document.createElement("nav");
+  const navStart = document.createElement("div");
   const navBrand = document.createElement("a");
+  const navMenu = document.createElement("div");
   const navEnd = document.createElement("div");
   const searchBox = document.createElement("div");
   const searchIcon = document.createElement("i");
@@ -12,6 +14,7 @@ function generateHeaderAndFooter() {
   const cartLink = document.createElement("a");
   const cartIcon = document.createElement("i");
   const cartBadge = document.createElement("span");
+  const langSwitch = document.createElement("div");
   const navAccount = document.createElement("div");
   const signUpButton = document.createElement("button");
   const signInButton = document.createElement("button");
@@ -34,36 +37,55 @@ function generateHeaderAndFooter() {
   navBrand.href = "/";
   navBrand.className = "text-decoration-none text-primary fs-3 fw-bolder";
   navBrand.textContent = "E-Shop";
+  navMenu.className = "d-flex justify-content-between align-items-center ms-4 gap-3 fw-semibold";
+  navMenu.innerHTML = `<a id="new-products" class="text-decoration-none locale" href="/san-pham-moi/"></a>
+                        <a id="top-sellers" class="text-decoration-none locale" href="/ban-chay/"></a>
+                        <a id="news" class="text-decoration-none locale" href="/tin-tuc/"></a>`;
+  navStart.className = "d-flex justify-content-between align-items-center";
   navEnd.className = "nav-end";
   searchBox.className = "search-box";
   searchIcon.className = "fas fa-search";
   searchInput.type = "search";
-  searchInput.placeholder = "Nhập tên sản phẩm...";
+  searchInput.id = "search-hint";
+  searchInput.className = "locale"
   cartLink.href = "/gio-hang/";
   cartLink.className = "position-relative";
   cartIcon.className = "fas fa-cart-shopping text-primary";
   cartBadge.className =
     "cart-badge position-absolute top-0 start-100 translate-middle badge bg-danger border border-light rounded-circle";
   cartBadge.innerText = "1";
+  langSwitch.className = "dropdown";
+  langSwitch.style.cursor = "pointer";
+  langSwitch.innerHTML = `<i data-bs-toggle="dropdown" class="fa-solid fa-language text-primary dropdown-toggle"></i>
+                          <ul class="dropdown-menu">
+                            <li onclick="setLang('vi-VN')" style="cursor: pointer" class="dropdown-item d-flex align-items-center gap-2">
+                              <img src="/assets/images/others/vn.jpg" width="30"/>
+                              <span>Tiếng Việt</span>
+                            </li>  
+                            <li onclick="setLang('en-US')" style="cursor: pointer" class="dropdown-item d-flex align-items-center gap-2">
+                            <img src="/assets/images/others/us.jpg" width="30"/>
+                              <span>English</span>
+                            </li>  
+                          </ul>`;
   navAccount.className = "nav-account";
-  signUpButton.className = "btn btn-link text-decoration-none";
-  signUpButton.textContent = "Đăng Ký";
-  signInButton.className = "btn btn-primary";
-  signInButton.textContent = "Đăng Nhập";
+  signUpButton.className = "btn btn-link text-decoration-none locale";
+  signUpButton.id = "sign-up";
+  signInButton.className = "btn btn-primary locale";
+  signInButton.id = "sign-in";
   signUpLink.href = "/dang-ky/";
   signInLink.href = "/dang-nhap/";
   avatarLink.className = "dropdown d-none";
   avatarLink.innerHTML = `<img 
                             class="dropdown-toggle"
                             data-bs-toggle="dropdown"
-                            src="https://avatars.githubusercontent.com/u/739984?v=4" 
+                            src="/assets/images/others/avatar.jpg" 
                             width="40" height="40" 
                             style="border-radius: 50%; border: 2px solid var(--bs-primary); cursor: pointer;"
                           >
                           <ul class="dropdown-menu">
-                            <li class="dropdown-item"><a class="text-decoration-none" href="/tai-khoan/">Thông tin tài khoản</a></li>
+                            <li class="dropdown-item"><a id="account-info" class="text-decoration-none locale" href="/tai-khoan/"></a></li>
                             <li><hr class="dropdown-divider"></li>
-                            <li class="dropdown-item"><a id="logout" class="text-decoration-none text-danger" href="${window.location.href}">Đăng xuất</a></li>                           
+                            <li class="dropdown-item"><a id="sign-out" class="text-decoration-none text-danger locale" href="${window.location.href}"></a></li>                           
                           </ul>`;
   drawerIcon.className = "fas fa-bars drawer-icon";
   drawerIcon.setAttribute("data-bs-toggle", "offcanvas");
@@ -83,6 +105,8 @@ function generateHeaderAndFooter() {
   footerBrand.textContent = "E-Shop";
   footerCopy.innerHTML = "2023 &copy; Team 9 CT188/01";
 
+  navStart.appendChild(navBrand);
+  navStart.appendChild(navMenu);
   signUpLink.appendChild(signUpButton);
   signInLink.appendChild(signInButton);
   navAccount.appendChild(signUpLink);
@@ -93,10 +117,11 @@ function generateHeaderAndFooter() {
   cartLink.appendChild(cartBadge);
   navEnd.appendChild(searchBox);
   navEnd.appendChild(cartLink);
+  navEnd.appendChild(langSwitch);
   navEnd.appendChild(avatarLink);
   navEnd.appendChild(navAccount);
   navEnd.appendChild(drawerIcon);
-  navBar.appendChild(navBrand);
+  navBar.appendChild(navStart);
   navBar.appendChild(navEnd);
   sideBarHeader.appendChild(closeIcon);
   sideBarContainer.appendChild(sideBarHeader);
@@ -144,7 +169,7 @@ document.querySelectorAll(".search-box input").forEach((inputEl) => {
   inputEl.addEventListener("keydown", (event) => handleSearchSubmit(event));
 });
 
-document.getElementById("logout").onclick = () => {
+document.getElementById("sign-out").onclick = () => {
   window.localStorage.removeItem("loggedInAccount");
   signUpLink.classList.remove("d-none");
   signInLink.classList.remove("d-none");

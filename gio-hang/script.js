@@ -14,6 +14,8 @@ window.onstorage = () => {
   updateCart();
 };
 
+const lang = window.localStorage.getItem("lang");
+
 showCart();
 
 function showCart() {
@@ -21,7 +23,7 @@ function showCart() {
     document.querySelector("#clear-all").classList.add("d-none");
     document.querySelector(
       "main"
-    ).innerHTML = `<div class="d-flex justify-content-center mt-5">Không có sản phẩm nào</div>`;
+    ).innerHTML = `<div class="d-flex justify-content-center mt-5 locale" id="no-product"></div>`;
   } else {
     document.querySelector("#clear-all").classList.remove("d-none");
     document.querySelector("tbody").innerHTML = "";
@@ -31,7 +33,7 @@ function showCart() {
     document.getElementById("clear-all").classList.remove("d-none");
     document.querySelector("main div").classList.remove("d-flex");
     document.querySelector("main div").classList.add("d-none");
-    document.querySelector("#confirm-button").classList.add("d-block");
+    document.querySelector("#confirm").classList.add("d-block");
     getProducts().then((products) => {
       let totalPurchases = 0;
       items.forEach((item, i) => {
@@ -42,7 +44,8 @@ function showCart() {
           totalPurchases += product.quanity * product.price;
         }
       });
-      document.querySelector("#total-purchase").textContent = totalPurchases.toLocaleString("vi-VN") + "đ";
+      document.querySelector("#total-purchase").textContent =
+        lang === "vi-VN" ? totalPurchases.toLocaleString("vi-VN") + "đ" : toUSCurrency(totalPurchases);
     });
   }
 }
@@ -65,8 +68,11 @@ function createRow(index, product) {
   image.style.width = "10rem";
   nameCell.textContent = product.name;
   quanityCell.textContent = product.quanity;
-  priceCell.textContent = product.price.toLocaleString("vi-VN") + "đ";
-  totalCostCell.textContent = (product.price * product.quanity).toLocaleString("vi-VN") + "đ";
+  priceCell.textContent = lang === "vi-VN" ? product.price.toLocaleString("vi-VN") + "đ" : toUSCurrency(product.price);
+  totalCostCell.textContent =
+    lang === "vi-VN"
+      ? (product.price * product.quanity).toLocaleString("vi-VN") + "đ"
+      : toUSCurrency(product.price * product.quanity);
   removeIcon.className = "fas fa-trash-alt text-danger";
   removeIcon.style.cursor = "pointer";
 
@@ -82,13 +88,20 @@ function createRow(index, product) {
 
   document.querySelector("table tbody").appendChild(row);
 
-  removeCell.onclick = () => {
+  removeIcon.onclick = () => {
     window.localStorage.removeItem(`cart-${product.id}`);
     row.remove();
     updateCart();
     const totalPurchases = document.getElementById("total-purchase");
-    const totalValue = parseInt(totalPurchases.innerText.replaceAll(".", "").replace("đ", ""));
-    totalPurchases.textContent = (totalValue - product.price * product.quanity).toLocaleString("vi-VN") + "đ";
+    const totalValue = parseInt(
+      totalPurchases.innerText.replaceAll(".", "").replace(",", "").replace("đ", "").replace("\u0024", "")
+    );
+    console.log(totalValue, product.price);
+    console.log(toUSCurrency(totalValue * 24260 - product.price * product.quanity));
+    totalPurchases.textContent =
+      lang === "vi-VN"
+        ? (totalValue - product.price * product.quanity).toLocaleString("vi-VN") + "đ"
+        : toUSCurrency(Math.abs(totalValue * 24260 - product.price * product.quanity));
   };
 }
 
@@ -127,5 +140,11 @@ function confirmPurchase(button) {
 }
 
 async function getProducts() {
-  return fetch("/assets/database/database.json").then((res) => res.json());
+  return fetch("/assets/jsons/database.json").then((res) => res.json());
+}
+
+function toUSCurrency(input) {
+  input = parseInt(input);
+  input /= 24260;
+  return "$" + Math.round(input).toLocaleString("en-US");
 }

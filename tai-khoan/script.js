@@ -1,17 +1,18 @@
 const accountInfo = JSON.parse(window.localStorage.getItem(window.localStorage.getItem("loggedInAccount")));
+const lang = window.localStorage.getItem("lang");
 
 if (accountInfo) {
-  document.getElementById("account-info").innerHTML = `<b>Tên</b>
+  document.getElementById("info").innerHTML = `<b class="locale" id="name">Tên</b>
         <p>${accountInfo.name}</p>
-        <b>Email</b>
+        <b class="locale" id="email">Email</b>
         <p>${accountInfo.email}</p>
-        <b>Số điện thoại</b>
+        <b class="locale" id="phone-number">Số điện thoại</b>
         <p>${accountInfo.phoneNumber}</p>
-        <b>Địa chỉ</b>
+        <b class="locale" id="address">Địa chỉ</b>
         <p>${accountInfo.address}</p>`;
   document.getElementById("avatar").classList.remove("d-none");
 
-  fetch("/assets/database/database.json").then((response) =>
+  fetch("/assets/jsons/database.json").then((response) =>
     response.json().then((data) => {
       let history = [];
       accountInfo.history.forEach((h) => {
@@ -25,7 +26,7 @@ if (accountInfo) {
         row.innerHTML = `<td>${index + 1}</td>
                        <td>${item.name}</td>
                        <td>${item.quanity}</td>
-                       <td>${new Date(item.date).toLocaleString("vi-VN")}</td>`;
+                       <td>${new Date(item.date).toLocaleString(lang)}</td>`;
         document.querySelector("tbody").appendChild(row);
       });
     })

@@ -10,31 +10,9 @@
 ### **Thống nhất:**
 
 - Phông chữ: **Inter**  
-   Thêm dòng sau vào đầu file CSS:
-
-  ```CSS
-  @import url("https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700;800;900&display=swap");
-  ```
-
   Áp dụng phông chữ cho thẻ body:
 
-  ```CSS
-  body {
-      /* Các thuộc tính khác */
-      font-family: Inter;
-  }
-  ```
-
 - Màu chủ đạo: **Xanh da trời**  
-   Thêm các biến vào file CSS:
-
-  ```CSS
-  :root {
-    --primary: #3b82f6;
-    --background: #f5f5f5;
-    --foreground: #0a0a0a;
-  }
-  ```
 
 - Tổ chức thư mục:  
   Các trang sẽ đưa vào một thư mục riêng với định dạng `tên-trang` (ví dụ: `dang-nhap`, `dang-ky`,...), trong mỗi thư mục gồm 1 file `index.html` (mục đích là khi truy cập đến trang sẽ không hiện đuôi `html` trên thanh địa chỉ) và 1 file CSS `style.css`.

@@ -9,12 +9,16 @@ if (query) {
 }
 
 function search(query = "") {
-  fetch("/assets/database/database.json").then((response) => {
+  fetch("/assets/jsons/database.json").then((response) => {
     response.json().then((data) => {
       const result = data.filter((item) => item.name.toLowerCase().includes(query.toLowerCase()));
-      document.querySelector("body h2").textContent = result.length
-        ? "Kết quả cho: " + `"${query}"`
-        : "Không có kết quả";
+
+      document.getElementById("sort").addEventListener("change", (event) => {
+        reGenerateProducts(event.target.value, result);
+        updateText();
+      });
+
+      document.querySelector("body h3").innerHTML += ` "${query}"`;
       const sortOption = window.localStorage.getItem("sort");
       reGenerateProducts(sortOption || "1", result);
 
