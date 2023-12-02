@@ -20,3 +20,15 @@ function onFormSubmit(form, event) {
     }
   }
 }
+$(document).ready(function(){
+  $('#eye').click(function(){
+    $(this).toggleClass('open');
+    $(this).children('i').toggleClass('fa-eye-slash fa-eye')
+    if($(this).hasClass('open')){
+      $(this).prew().attr('type', 'text');
+
+    }else{
+      $(this).prew().attr('type', 'password');
+    }
+  });
+});

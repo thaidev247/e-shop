@@ -45,13 +45,14 @@ body {
 .form-group i {
   color: #1b1515;
   font-size: 14px;
-  padding-top: 10px;
-  padding-right: 10px;
+  padding-top: 14px;
+  padding-right: 29px;
+  padding-left: 10px;
   width: 24px;
   height: 24px;
   top: 194px;
   left: 42px;
-  padding: 7.28px, 1px, 5px, 1px;
+  
 }
 .form-input {
   background: transparent;
@@ -66,6 +67,7 @@ body {
 #eye i {
   padding-right: 0;
   cursor: pointer;
+  padding-right: 20px;
 }
 
 .form-submit {
