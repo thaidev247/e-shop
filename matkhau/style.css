@@ -89,3 +89,18 @@ body {
   --background: #f5f5f5;
   --foreground: #0a0a0a;
 }
+.form-password {
+  background-color: #e5e5e5;
+  size: 100%;
+  border-bottom: 1px solid #0c0606;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  display: flex;
+  border-radius: 25px;
+  width: 332px;
+  height: 41px;
+  top: 187px;
+  left: 33px;
+  border-radius: 10px;
+  text-align: center;
+}
