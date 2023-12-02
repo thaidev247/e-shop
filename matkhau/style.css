@@ -14,7 +14,7 @@ body {
   align-items: center;
 }
 #form-login {
-  max-width: 359px;
+  max-width: 390px;
   background: rgb(248, 247, 247);
   flex-grow: 1;
   padding: 30px 30px 40px;
@@ -35,7 +35,7 @@ body {
   margin-bottom: 20px;
   display: flex;
   border-radius: 25px;
-  width: 362px;
+  width: 332px;
   height: 41px;
   top: 187px;
   left: 33px;
