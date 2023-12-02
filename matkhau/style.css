@@ -13,7 +13,7 @@ body {
   justify-content: center;
   align-items: center;
 }
-#form-login {
+#form-new {
   max-width: 390px;
   background: rgb(248, 247, 247);
   flex-grow: 1;
@@ -21,13 +21,13 @@ body {
   box-shadow: 0px 0px 10px 2px rgb(22, 20, 20);
   border-radius: 10px;
 }
-.form-heading {
+.form-newpassword {
   font-size: 25px;
   color: #0c0808;
   text-align: center;
   margin-bottom: 30px;
 }
-.form-group {
+.form-reset {
   background-color: #e5e5e5;
   size: 100%;
   border-bottom: 1px solid #0c0606;
@@ -42,19 +42,8 @@ body {
   border-radius: 10px;
   text-align: center;
 }
-.form-group i {
-  color: #1b1515;
-  font-size: 14px;
-  padding-top: 14px;
-  padding-right: 29px;
-  padding-left: 10px;
-  width: 24px;
-  height: 24px;
-  top: 194px;
-  left: 42px;
-  
-}
-.form-input {
+
+.form-inpuut {
   background: transparent;
   border: 0;
   outline: 0;
@@ -62,12 +51,12 @@ body {
   flex-grow: 1;
   margin-left: 25px;
 }
-.form-input::placeholder {
+.form-inpuut::placeholder {
   color: #100f0f;
 }
 
 
-.form-submit {
+.form-submitt {
   background: transparent;
   background-color: #0d71ec;
   border: 1px solid #0f0d0d;
@@ -81,7 +70,7 @@ body {
   text-align: center;
 }
 
-.form-submit:hover {
+.form-submitt:hover {
   border: 1px solid #e4eefa;
 }
 :root {
