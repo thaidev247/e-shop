@@ -6,7 +6,7 @@ body {
   text-align: center;
   font-family: Inter;
 }
-#wrapper {
+#wrapper{
   padding-top: 3rem;
   min-height: 100%;
   display: flex;
@@ -65,11 +65,7 @@ body {
 .form-input::placeholder {
   color: #100f0f;
 }
-#eye i {
-  padding-right: 0;
-  cursor: pointer;
-  padding-right: 20px;
-}
+
 
 .form-submit {
   background: transparent;
