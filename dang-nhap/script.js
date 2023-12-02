@@ -25,10 +25,10 @@ $(document).ready(function(){
     $(this).toggleClass('open');
     $(this).children('i').toggleClass('fa-eye-slash fa-eye')
     if($(this).hasClass('open')){
-      $(this).prew().attr('type', 'text');
+      $(this).prev().attr('type', 'text');
 
     }else{
-      $(this).prew().attr('type', 'password');
+      $(this).prev().attr('type', 'password');
     }
   });
 });
