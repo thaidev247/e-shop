@@ -30,6 +30,7 @@ function generateHeaderAndFooter() {
 
   // Footer
   const footerStart = document.createElement("div");
+  const footerEnd = document.createElement("div");
   const footerBrand = document.createElement("a");
   const footerCopy = document.createElement("span");
 
@@ -100,6 +101,16 @@ function generateHeaderAndFooter() {
 
   // Footer
   footerStart.className = "footer-start";
+  footerEnd.className = "d-flex flex-column align-items-start justify-content-center gap-2";
+  footerEnd.innerHTML = `<div class="d-flex align-items-center text-primary gap-2">
+                          <i class="fa-solid fa-phone"></i><span>1900 2023</span>
+                        </div>
+                        <div class="d-flex align-items-center text-primary gap-2">
+                          <i class="fa-solid fa-envelope"></i><span>contact.eshop@hotmail.com</span>   
+                        </div>
+                        <div class="d-flex align-items-center text-primary gap-2">
+                          <i class="fa-solid fa-location-dot"></i><span>Đ. 3/2, P. Xuân Khánh, Q. Ninh Kiều, TP. Cần Thơ</span>
+                        </div>`;
   footerBrand.href = "/";
   footerBrand.className = "brand";
   footerBrand.textContent = "E-Shop";
@@ -146,6 +157,7 @@ function generateHeaderAndFooter() {
 
   header.appendChild(navBar);
   footer.appendChild(footerStart);
+  footer.appendChild(footerEnd);
 
   if (window.localStorage.getItem("loggedInAccount")) {
     signUpLink.classList.add("d-none");
