@@ -92,12 +92,15 @@ function createRow(index, product) {
     window.localStorage.removeItem(`cart-${product.id}`);
     row.remove();
     updateCart();
+    items = Object.keys(window.localStorage)
+      .filter((key) => key.includes("cart"))
+      .map((key) => {
+        return { id: key.replace("cart-", ""), quanity: window.localStorage.getItem(key) };
+      });
     const totalPurchases = document.getElementById("total-purchase");
     const totalValue = parseInt(
       totalPurchases.innerText.replaceAll(".", "").replace(",", "").replace("đ", "").replace("\u0024", "")
     );
-    console.log(totalValue, product.price);
-    console.log(toUSCurrency(totalValue * 24260 - product.price * product.quanity));
     totalPurchases.textContent =
       lang === "vi-VN"
         ? (totalValue - product.price * product.quanity).toLocaleString("vi-VN") + "đ"

@@ -37,7 +37,7 @@ function generateHeaderAndFooter() {
   navBrand.href = "/";
   navBrand.className = "text-decoration-none text-primary fs-3 fw-bolder";
   navBrand.textContent = "E-Shop";
-  navMenu.className = "d-flex justify-content-between align-items-center ms-4 gap-3 fw-semibold";
+  navMenu.className = "d-none justify-content-between align-items-center ms-4 gap-3 fw-semibold nav-menu";
   navMenu.innerHTML = `<a id="new-products" class="text-decoration-none locale" href="/san-pham-moi/"></a>
                         <a id="top-sellers" class="text-decoration-none locale" href="/ban-chay/"></a>
                         <a id="news" class="text-decoration-none locale" href="/tin-tuc/"></a>`;
@@ -47,7 +47,7 @@ function generateHeaderAndFooter() {
   searchIcon.className = "fas fa-search";
   searchInput.type = "search";
   searchInput.id = "search-hint";
-  searchInput.className = "locale"
+  searchInput.className = "locale";
   cartLink.href = "/gio-hang/";
   cartLink.className = "position-relative";
   cartIcon.className = "fas fa-cart-shopping text-primary";
@@ -133,6 +133,11 @@ function generateHeaderAndFooter() {
     sideBarContainer.appendChild(sidebarAccount);
   }
   sideBarContainer.appendChild(searchBox.cloneNode(true));
+  sideBarContainer.innerHTML += `<div class="d-flex flex-column gap-3 mt-3">
+                                  <a id="new-products" class="text-decoration-none locale" href="/san-pham-moi/"></a>
+                                  <a id="top-sellers" class="text-decoration-none locale" href="/ban-chay/"></a>
+                                  <a id="news" class="text-decoration-none locale" href="/tin-tuc/"></a>
+                                </div>`;
   navBar.appendChild(sideBarContainer);
 
   // Footer

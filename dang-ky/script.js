@@ -20,6 +20,10 @@ function onFormSubmit(form, event) {
     form.reset();
     return;
   } else {
+    if (newAccount.password.length < 8) {
+      alert(lang === "vi-VN" ? "Mật khẩu phải có ít nhất 8 ký tự!" : "Password must have at least 8 characters!");
+      return;
+    }
     if (newAccount.password === rePassword) {
       const accountString = JSON.stringify(newAccount, null, 2);
       window.localStorage.setItem(newAccount.email, accountString);

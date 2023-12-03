@@ -165,7 +165,7 @@ nav .button-ghost:hover {
   background-color: var(--gray-200);
 }
 
-@media (min-width: 700px) {
+@media (min-width: 1000px) {
   nav .search-box {
     display: flex;
   }
@@ -180,5 +180,9 @@ nav .button-ghost:hover {
 
   .drawer-icon {
     display: none;
+  }
+
+  .nav-menu {
+    display: flex !important;
   }
 }
